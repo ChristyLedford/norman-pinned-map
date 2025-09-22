@@ -1,0 +1,3541 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_70a83a80846318f37a59150eb7ec55e6 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_70a83a80846318f37a59150eb7ec55e6" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_70a83a80846318f37a59150eb7ec55e6 = L.map(
+                "map_70a83a80846318f37a59150eb7ec55e6",
+                {
+                    center: [35.2209, -97.4433],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 13,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_a5e0340670a830c80009e2696b214876 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var poly_line_b2e0ca139f09f6ae32f86343f7c7b05d = L.polyline(
+                [[35.2209, -97.4433], [35.3209, -97.4433]],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "purple", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var poly_line_856c5f832c977b0d012c0e549dab9523 = L.polyline(
+                [[35.2209, -97.4433], [35.1709, -97.35669745962154]],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "purple", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var poly_line_1c70b26d4230c433ee009d12c4d3307f = L.polyline(
+                [[35.2209, -97.4433], [35.1709, -97.52990254037844]],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "purple", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var marker_c40bc63621312802cba632d2cf9bda1f = L.marker(
+                [35.2459, -97.39999872981078],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var div_icon_8c3605e32c17fd962dd954d0b73e2704 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\u0027font-weight:bold;font-size:14px;color:darkpurple\u0027\u003eSection A\u003c/div\u003e"});
+            marker_c40bc63621312802cba632d2cf9bda1f.setIcon(div_icon_8c3605e32c17fd962dd954d0b73e2704);
+        
+    
+            var marker_60404aa9851c29a30eeaec621b10f2fc = L.marker(
+                [35.1709, -97.4433],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var div_icon_0ee3e876728d7ed3a84592aa99fa4467 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\u0027font-weight:bold;font-size:14px;color:darkpurple\u0027\u003eSection B\u003c/div\u003e"});
+            marker_60404aa9851c29a30eeaec621b10f2fc.setIcon(div_icon_0ee3e876728d7ed3a84592aa99fa4467);
+        
+    
+            var marker_3cb5c884c01bb3087df2f9b08412fecb = L.marker(
+                [35.2459, -97.48660127018921],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var div_icon_36cc56ea562411a60990af4a699ab5c8 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\u0027font-weight:bold;font-size:14px;color:darkpurple\u0027\u003eSection C\u003c/div\u003e"});
+            marker_3cb5c884c01bb3087df2f9b08412fecb.setIcon(div_icon_36cc56ea562411a60990af4a699ab5c8);
+        
+    
+            var marker_0cfd58a4a4c622fbf46d456119217cc8 = L.marker(
+                [35.2209, -97.4433],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_770f87921b8bfa17b86b058063849203 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkblue", "prefix": "glyphicon"}
+            );
+            marker_0cfd58a4a4c622fbf46d456119217cc8.setIcon(icon_770f87921b8bfa17b86b058063849203);
+        
+    
+        var popup_eec04f4c8eaa1f3be56cddfb498a8f35 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_097dd11186f88d722b6f47510a674cdc = $(`<div id="html_097dd11186f88d722b6f47510a674cdc" style="width: 100.0%; height: 100.0%;">Origin Point</div>`)[0];
+            popup_eec04f4c8eaa1f3be56cddfb498a8f35.setContent(html_097dd11186f88d722b6f47510a674cdc);
+        
+
+        marker_0cfd58a4a4c622fbf46d456119217cc8.bindPopup(popup_eec04f4c8eaa1f3be56cddfb498a8f35)
+        ;
+
+        
+    
+    
+            var marker_a59b30e7f962e837eb6a72b0662a3b59 = L.marker(
+                [35.22188505996103, -97.44684480658441],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_8e11be756a5ca653043cbe3d015e09b3 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_a59b30e7f962e837eb6a72b0662a3b59.setIcon(icon_8e11be756a5ca653043cbe3d015e09b3);
+        
+    
+        var popup_19eba814c93f09a86ac0721dcb4ff8a2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_60822b736456b11f1cd32c7b20a8ca2d = $(`<div id="html_60822b736456b11f1cd32c7b20a8ca2d" style="width: 100.0%; height: 100.0%;">City Hall and Police Dept</div>`)[0];
+            popup_19eba814c93f09a86ac0721dcb4ff8a2.setContent(html_60822b736456b11f1cd32c7b20a8ca2d);
+        
+
+        marker_a59b30e7f962e837eb6a72b0662a3b59.bindPopup(popup_19eba814c93f09a86ac0721dcb4ff8a2)
+        ;
+
+        
+    
+    
+            var marker_1ec9b5089a94b06b4f53cfd8ecf61cbd = L.marker(
+                [35.22009658527984, -97.44130422692834],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_7c1fc3e816a5e256307e07d54b2178fc = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_1ec9b5089a94b06b4f53cfd8ecf61cbd.setIcon(icon_7c1fc3e816a5e256307e07d54b2178fc);
+        
+    
+        var popup_64fa3f67a9ad0813f853a55aaf6ef3fc = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b49b3370d8bff97b2db4e1c2dd4c6572 = $(`<div id="html_b49b3370d8bff97b2db4e1c2dd4c6572" style="width: 100.0%; height: 100.0%;">Cleveland County Courthouse</div>`)[0];
+            popup_64fa3f67a9ad0813f853a55aaf6ef3fc.setContent(html_b49b3370d8bff97b2db4e1c2dd4c6572);
+        
+
+        marker_1ec9b5089a94b06b4f53cfd8ecf61cbd.bindPopup(popup_64fa3f67a9ad0813f853a55aaf6ef3fc)
+        ;
+
+        
+    
+    
+            var marker_e3f371642c2e3110622aff95cc908939 = L.marker(
+                [35.275544855302485, -97.47466258964278],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_9357cdc3f26011a6f12acd094f1192e6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_e3f371642c2e3110622aff95cc908939.setIcon(icon_9357cdc3f26011a6f12acd094f1192e6);
+        
+    
+        var popup_ac8cf8d17432f5dec8ec72e618222f58 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4229bc7451f15268bbf1da8ae41b0459 = $(`<div id="html_4229bc7451f15268bbf1da8ae41b0459" style="width: 100.0%; height: 100.0%;">Cleveland County Jail</div>`)[0];
+            popup_ac8cf8d17432f5dec8ec72e618222f58.setContent(html_4229bc7451f15268bbf1da8ae41b0459);
+        
+
+        marker_e3f371642c2e3110622aff95cc908939.bindPopup(popup_ac8cf8d17432f5dec8ec72e618222f58)
+        ;
+
+        
+    
+    
+            var marker_255b5de6bc07746b96d7c266a018382e = L.marker(
+                [35.26147134668844, -97.46711287260074],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_7ca897af2a636eabfb4850544e0bb990 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_255b5de6bc07746b96d7c266a018382e.setIcon(icon_7ca897af2a636eabfb4850544e0bb990);
+        
+    
+        var popup_f4d4ae3ca93bf1c5d78c40f5e0625fcc = L.popup({"maxWidth": "100%"});
+
+        
+            var html_7e6173b7207a53365e1f1fc0e0c61f61 = $(`<div id="html_7e6173b7207a53365e1f1fc0e0c61f61" style="width: 100.0%; height: 100.0%;">Cleveland County Juvenile Services</div>`)[0];
+            popup_f4d4ae3ca93bf1c5d78c40f5e0625fcc.setContent(html_7e6173b7207a53365e1f1fc0e0c61f61);
+        
+
+        marker_255b5de6bc07746b96d7c266a018382e.bindPopup(popup_f4d4ae3ca93bf1c5d78c40f5e0625fcc)
+        ;
+
+        
+    
+    
+            var marker_ea8a118b01acf21ade54a99832a419eb = L.marker(
+                [35.22407459482591, -97.42411077516455],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_b29591894da8f25b48f1b88c2f3cf101 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_ea8a118b01acf21ade54a99832a419eb.setIcon(icon_b29591894da8f25b48f1b88c2f3cf101);
+        
+    
+        var popup_0853fdf1852fe2a0fc256e0a57d292fa = L.popup({"maxWidth": "100%"});
+
+        
+            var html_11a037fe6c9cf3a928fdf73e3e2dbd53 = $(`<div id="html_11a037fe6c9cf3a928fdf73e3e2dbd53" style="width: 100.0%; height: 100.0%;">Children's Recovery Center</div>`)[0];
+            popup_0853fdf1852fe2a0fc256e0a57d292fa.setContent(html_11a037fe6c9cf3a928fdf73e3e2dbd53);
+        
+
+        marker_ea8a118b01acf21ade54a99832a419eb.bindPopup(popup_0853fdf1852fe2a0fc256e0a57d292fa)
+        ;
+
+        
+    
+    
+            var marker_4d093be7c13681909533a8b6084f0e60 = L.marker(
+                [35.19883891279106, -97.44489630473119],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_62712204fc99ac25ec35810a4906daf2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_4d093be7c13681909533a8b6084f0e60.setIcon(icon_62712204fc99ac25ec35810a4906daf2);
+        
+    
+        var popup_27a3e4bbae0c58f5000e0129850a338a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_09b3856cc2f6b5ef8329a65c62b62c09 = $(`<div id="html_09b3856cc2f6b5ef8329a65c62b62c09" style="width: 100.0%; height: 100.0%;">University of Oklahoma</div>`)[0];
+            popup_27a3e4bbae0c58f5000e0129850a338a.setContent(html_09b3856cc2f6b5ef8329a65c62b62c09);
+        
+
+        marker_4d093be7c13681909533a8b6084f0e60.bindPopup(popup_27a3e4bbae0c58f5000e0129850a338a)
+        ;
+
+        
+    
+    
+            var marker_4d1690818bd3172fa39ac5e40a014202 = L.marker(
+                [35.21284460950694, -97.44414801091655],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_43f12d41c1e3ec0c0328dd72a6507daa = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_4d1690818bd3172fa39ac5e40a014202.setIcon(icon_43f12d41c1e3ec0c0328dd72a6507daa);
+        
+    
+        var popup_39336f99816a5531d0431a8da4a16687 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ee178efdc6ec71989b8ee35b37052a37 = $(`<div id="html_ee178efdc6ec71989b8ee35b37052a37" style="width: 100.0%; height: 100.0%;">Campus Corner</div>`)[0];
+            popup_39336f99816a5531d0431a8da4a16687.setContent(html_ee178efdc6ec71989b8ee35b37052a37);
+        
+
+        marker_4d1690818bd3172fa39ac5e40a014202.bindPopup(popup_39336f99816a5531d0431a8da4a16687)
+        ;
+
+        
+    
+    
+            var marker_26d115d2e7678deca8cea9d5104d8d5e = L.marker(
+                [35.20569576883869, -97.44487616291335],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_496a8c76b0d92cdf061e85d2f06722e8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_26d115d2e7678deca8cea9d5104d8d5e.setIcon(icon_496a8c76b0d92cdf061e85d2f06722e8);
+        
+    
+        var popup_48e34565960ed8e7d9fc7fcf1a6f2db1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_40ceb4e2777ea971653019136082c1a2 = $(`<div id="html_40ceb4e2777ea971653019136082c1a2" style="width: 100.0%; height: 100.0%;">South Oval</div>`)[0];
+            popup_48e34565960ed8e7d9fc7fcf1a6f2db1.setContent(html_40ceb4e2777ea971653019136082c1a2);
+        
+
+        marker_26d115d2e7678deca8cea9d5104d8d5e.bindPopup(popup_48e34565960ed8e7d9fc7fcf1a6f2db1)
+        ;
+
+        
+    
+    
+            var marker_21f8bf99cfd2719e2dcc6a70d309594a = L.marker(
+                [35.205980139544295, -97.44228168854093],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_3f7cf8b53a477377eef7845f2e8ad66a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_21f8bf99cfd2719e2dcc6a70d309594a.setIcon(icon_3f7cf8b53a477377eef7845f2e8ad66a);
+        
+    
+        var popup_086b8a832b64757839f4c32ce17aa141 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_329e1d8e645bcdc5cccfb6e5d04fea58 = $(`<div id="html_329e1d8e645bcdc5cccfb6e5d04fea58" style="width: 100.0%; height: 100.0%;">Gaylord Memorial Stadium</div>`)[0];
+            popup_086b8a832b64757839f4c32ce17aa141.setContent(html_329e1d8e645bcdc5cccfb6e5d04fea58);
+        
+
+        marker_21f8bf99cfd2719e2dcc6a70d309594a.bindPopup(popup_086b8a832b64757839f4c32ce17aa141)
+        ;
+
+        
+    
+    
+            var marker_47de383f5c2414ad40d39f90ae964c93 = L.marker(
+                [35.189812990452786, -97.45626358350745],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_f359bb735b09eb787745f26a13bbb609 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_47de383f5c2414ad40d39f90ae964c93.setIcon(icon_f359bb735b09eb787745f26a13bbb609);
+        
+    
+        var popup_fcf635b76094419759fd7b005751cf13 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_03337e349b88355e6ab42396c9a121f4 = $(`<div id="html_03337e349b88355e6ab42396c9a121f4" style="width: 100.0%; height: 100.0%;">Lloyd Noble Center</div>`)[0];
+            popup_fcf635b76094419759fd7b005751cf13.setContent(html_03337e349b88355e6ab42396c9a121f4);
+        
+
+        marker_47de383f5c2414ad40d39f90ae964c93.bindPopup(popup_fcf635b76094419759fd7b005751cf13)
+        ;
+
+        
+    
+    
+            var marker_9fcec32918e092017aa12c482f13a65a = L.marker(
+                [35.21178509048819, -97.44513129916717],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_8e8fdc95deb5c08b295c0f1063f68a80 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_9fcec32918e092017aa12c482f13a65a.setIcon(icon_8e8fdc95deb5c08b295c0f1063f68a80);
+        
+    
+        var popup_4ec66e2d385092372b6eba472bcef7e2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0fdfd2bb509ee34b58e594efebf2da7d = $(`<div id="html_0fdfd2bb509ee34b58e594efebf2da7d" style="width: 100.0%; height: 100.0%;">Whitehand Hall - Masonic History</div>`)[0];
+            popup_4ec66e2d385092372b6eba472bcef7e2.setContent(html_0fdfd2bb509ee34b58e594efebf2da7d);
+        
+
+        marker_9fcec32918e092017aa12c482f13a65a.bindPopup(popup_4ec66e2d385092372b6eba472bcef7e2)
+        ;
+
+        
+    
+    
+            var marker_1685958a102cfc0e4d7b08ffea8e69c0 = L.marker(
+                [35.208083841452584, -97.44686905992609],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_3489482f77381f1a3fde69472b5b7cb6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_1685958a102cfc0e4d7b08ffea8e69c0.setIcon(icon_3489482f77381f1a3fde69472b5b7cb6);
+        
+    
+        var popup_3045650ab38a71d529a7234ce7ab6411 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8c5628cd1cf497f3529e9637e4bc6ca0 = $(`<div id="html_8c5628cd1cf497f3529e9637e4bc6ca0" style="width: 100.0%; height: 100.0%;">Ellison Hall - Masonic History</div>`)[0];
+            popup_3045650ab38a71d529a7234ce7ab6411.setContent(html_8c5628cd1cf497f3529e9637e4bc6ca0);
+        
+
+        marker_1685958a102cfc0e4d7b08ffea8e69c0.bindPopup(popup_3045650ab38a71d529a7234ce7ab6411)
+        ;
+
+        
+    
+    
+            var marker_b09f33743e9e80dc8acbf234aefdbae3 = L.marker(
+                [35.208650564050025, -97.44535495186265],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_cf8ab93f2c2282194af69a6456efbc8a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_b09f33743e9e80dc8acbf234aefdbae3.setIcon(icon_cf8ab93f2c2282194af69a6456efbc8a);
+        
+    
+        var popup_140ef1b8f56e6d2ed99f3c77a42f6ca1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_29e66ac4ae7d2deddcf8845b8a052abd = $(`<div id="html_29e66ac4ae7d2deddcf8845b8a052abd" style="width: 100.0%; height: 100.0%;">Evans Hall - Masonic Cornerstone</div>`)[0];
+            popup_140ef1b8f56e6d2ed99f3c77a42f6ca1.setContent(html_29e66ac4ae7d2deddcf8845b8a052abd);
+        
+
+        marker_b09f33743e9e80dc8acbf234aefdbae3.bindPopup(popup_140ef1b8f56e6d2ed99f3c77a42f6ca1)
+        ;
+
+        
+    
+    
+            var marker_6643fd0c2cc20b89e5c24ce94a70560d = L.marker(
+                [35.204046154149545, -97.4393857432176],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_765f37b18cddcfe9b29f884529e6009d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_6643fd0c2cc20b89e5c24ce94a70560d.setIcon(icon_765f37b18cddcfe9b29f884529e6009d);
+        
+    
+        var popup_a93302976d699847c489f0dae9c34ffe = L.popup({"maxWidth": "100%"});
+
+        
+            var html_702ac468c9de571b790a0392589042ee = $(`<div id="html_702ac468c9de571b790a0392589042ee" style="width: 100.0%; height: 100.0%;">Headington Hall</div>`)[0];
+            popup_a93302976d699847c489f0dae9c34ffe.setContent(html_702ac468c9de571b790a0392589042ee);
+        
+
+        marker_6643fd0c2cc20b89e5c24ce94a70560d.bindPopup(popup_a93302976d699847c489f0dae9c34ffe)
+        ;
+
+        
+    
+    
+            var marker_ac916cc59b38fcbd28abc1fd9317de82 = L.marker(
+                [35.1997804105147, -97.42938553800383],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_890c518d30ea90970af480808fe839c2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_ac916cc59b38fcbd28abc1fd9317de82.setIcon(icon_890c518d30ea90970af480808fe839c2);
+        
+    
+        var popup_2151aefcf176e7ec88ad937960948cc5 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_796a17b82da5a68a42c4449abf2bfdf0 = $(`<div id="html_796a17b82da5a68a42c4449abf2bfdf0" style="width: 100.0%; height: 100.0%;">The Flats at Norman Student Housing</div>`)[0];
+            popup_2151aefcf176e7ec88ad937960948cc5.setContent(html_796a17b82da5a68a42c4449abf2bfdf0);
+        
+
+        marker_ac916cc59b38fcbd28abc1fd9317de82.bindPopup(popup_2151aefcf176e7ec88ad937960948cc5)
+        ;
+
+        
+    
+    
+            var marker_f11ef063c34584415ff01b348d7e88c0 = L.marker(
+                [35.2036728817475, -97.42668187124404],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_4e9dd2f56c8081a6878b8c529cbbb0fc = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_f11ef063c34584415ff01b348d7e88c0.setIcon(icon_4e9dd2f56c8081a6878b8c529cbbb0fc);
+        
+    
+        var popup_5ac00d8691e76483d110aa86876b4dcd = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a59d351871e3957850795c37672e6d58 = $(`<div id="html_a59d351871e3957850795c37672e6d58" style="width: 100.0%; height: 100.0%;">Millennium Student Living</div>`)[0];
+            popup_5ac00d8691e76483d110aa86876b4dcd.setContent(html_a59d351871e3957850795c37672e6d58);
+        
+
+        marker_f11ef063c34584415ff01b348d7e88c0.bindPopup(popup_5ac00d8691e76483d110aa86876b4dcd)
+        ;
+
+        
+    
+    
+            var marker_65e3c741702e8543dd08d68c013268f5 = L.marker(
+                [35.20879242470278, -97.41445099780684],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_7d8d7fdd8ff555ba2e16cbe958e00dff = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_65e3c741702e8543dd08d68c013268f5.setIcon(icon_7d8d7fdd8ff555ba2e16cbe958e00dff);
+        
+    
+        var popup_47fc77ae1178dc8556c34c21ffd3d072 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b6987af6bad001a435cfdb3351ee017b = $(`<div id="html_b6987af6bad001a435cfdb3351ee017b" style="width: 100.0%; height: 100.0%;">Montara Park Student Apartments</div>`)[0];
+            popup_47fc77ae1178dc8556c34c21ffd3d072.setContent(html_b6987af6bad001a435cfdb3351ee017b);
+        
+
+        marker_65e3c741702e8543dd08d68c013268f5.bindPopup(popup_47fc77ae1178dc8556c34c21ffd3d072)
+        ;
+
+        
+    
+    
+            var marker_bebfbcac6bf4ec0f182a5a7aaa358814 = L.marker(
+                [35.199866281877576, -97.44041129809803],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_d1d7861473874965f05a27841e1fc205 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_bebfbcac6bf4ec0f182a5a7aaa358814.setIcon(icon_d1d7861473874965f05a27841e1fc205);
+        
+    
+        var popup_fb6d6464aa15472a7788234045deab6b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_613e61b70d36f5d8a404e1989c292809 = $(`<div id="html_613e61b70d36f5d8a404e1989c292809" style="width: 100.0%; height: 100.0%;">Cross Village Student Dormitory</div>`)[0];
+            popup_fb6d6464aa15472a7788234045deab6b.setContent(html_613e61b70d36f5d8a404e1989c292809);
+        
+
+        marker_bebfbcac6bf4ec0f182a5a7aaa358814.bindPopup(popup_fb6d6464aa15472a7788234045deab6b)
+        ;
+
+        
+    
+    
+            var marker_d9a12b95837fde3f07a8f43b4b53e717 = L.marker(
+                [35.20100780928462, -97.4426981801729],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_832f926d4b174e58edfb6962b29aca98 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_d9a12b95837fde3f07a8f43b4b53e717.setIcon(icon_832f926d4b174e58edfb6962b29aca98);
+        
+    
+        var popup_b2657822e697b76601d0821d107881e1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9426fad8330793eda7159010123241aa = $(`<div id="html_9426fad8330793eda7159010123241aa" style="width: 100.0%; height: 100.0%;">Couch Center Student Dormitory</div>`)[0];
+            popup_b2657822e697b76601d0821d107881e1.setContent(html_9426fad8330793eda7159010123241aa);
+        
+
+        marker_d9a12b95837fde3f07a8f43b4b53e717.bindPopup(popup_b2657822e697b76601d0821d107881e1)
+        ;
+
+        
+    
+    
+            var marker_8b13f81f351cebadbf3c828dcf245b8f = L.marker(
+                [35.20924828163921, -97.43505924916889],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_0acae45d463355cdc4d351eccc8a3931 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_8b13f81f351cebadbf3c828dcf245b8f.setIcon(icon_0acae45d463355cdc4d351eccc8a3931);
+        
+    
+        var popup_7a2a28ca3c4dffc1da3807e6f515f2d5 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d2ee3a307c33d698fff524de8e709713 = $(`<div id="html_d2ee3a307c33d698fff524de8e709713" style="width: 100.0%; height: 100.0%;">Callaway House Apartments Student Housing</div>`)[0];
+            popup_7a2a28ca3c4dffc1da3807e6f515f2d5.setContent(html_d2ee3a307c33d698fff524de8e709713);
+        
+
+        marker_8b13f81f351cebadbf3c828dcf245b8f.bindPopup(popup_7a2a28ca3c4dffc1da3807e6f515f2d5)
+        ;
+
+        
+    
+    
+            var marker_79cf03744e84311e42fd2c9c16216176 = L.marker(
+                [35.20237440265967, -97.41333684857659],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_3394473e1735c2d5c85d51d74ab0e006 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_79cf03744e84311e42fd2c9c16216176.setIcon(icon_3394473e1735c2d5c85d51d74ab0e006);
+        
+    
+        var popup_32384b5d8682553245c631a8d9534c59 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1a4cde174b0651e0666495b3d35299f5 = $(`<div id="html_1a4cde174b0651e0666495b3d35299f5" style="width: 100.0%; height: 100.0%;">Twin Creek Village Apartments</div>`)[0];
+            popup_32384b5d8682553245c631a8d9534c59.setContent(html_1a4cde174b0651e0666495b3d35299f5);
+        
+
+        marker_79cf03744e84311e42fd2c9c16216176.bindPopup(popup_32384b5d8682553245c631a8d9534c59)
+        ;
+
+        
+    
+    
+            var marker_d1da450eb8c2b552bfce04d3bd25f836 = L.marker(
+                [35.190615951334195, -97.44676232611887],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_4452ed71db18a6c2aaa0ed4fd62b6e4a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_d1da450eb8c2b552bfce04d3bd25f836.setIcon(icon_4452ed71db18a6c2aaa0ed4fd62b6e4a);
+        
+    
+        var popup_4beecf88d1afdcaaf8a490c30afda99a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4160cb3b09752e50838335a7704e84cc = $(`<div id="html_4160cb3b09752e50838335a7704e84cc" style="width: 100.0%; height: 100.0%;">OU Traditions Square West Student Apartments</div>`)[0];
+            popup_4beecf88d1afdcaaf8a490c30afda99a.setContent(html_4160cb3b09752e50838335a7704e84cc);
+        
+
+        marker_d1da450eb8c2b552bfce04d3bd25f836.bindPopup(popup_4beecf88d1afdcaaf8a490c30afda99a)
+        ;
+
+        
+    
+    
+            var marker_de8d68b465559a7fdfbe2d00a9ae3076 = L.marker(
+                [35.187459400565366, -97.41912484368534],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_1d65fd3870d33d0b784f65a3d975c61b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_de8d68b465559a7fdfbe2d00a9ae3076.setIcon(icon_1d65fd3870d33d0b784f65a3d975c61b);
+        
+    
+        var popup_91b2aecc2d84afddec87c4f874a29071 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d2493bb66d2afaa7e0a52a64b062ceb0 = $(`<div id="html_d2493bb66d2afaa7e0a52a64b062ceb0" style="width: 100.0%; height: 100.0%;">The 2900 Student Housing Center</div>`)[0];
+            popup_91b2aecc2d84afddec87c4f874a29071.setContent(html_d2493bb66d2afaa7e0a52a64b062ceb0);
+        
+
+        marker_de8d68b465559a7fdfbe2d00a9ae3076.bindPopup(popup_91b2aecc2d84afddec87c4f874a29071)
+        ;
+
+        
+    
+    
+            var marker_fa6cc8926bf02c83ecf4999515356c53 = L.marker(
+                [35.21565357503506, -97.44152665398084],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_a27e0b4928d297313dd8232a19fec62e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_fa6cc8926bf02c83ecf4999515356c53.setIcon(icon_a27e0b4928d297313dd8232a19fec62e);
+        
+    
+        var popup_8a38644df688d3fb0ded9124d45c3c26 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2d2bbf8641fcd22e6f2208f43cf7a990 = $(`<div id="html_2d2bbf8641fcd22e6f2208f43cf7a990" style="width: 100.0%; height: 100.0%;">University Blvd Apartments</div>`)[0];
+            popup_8a38644df688d3fb0ded9124d45c3c26.setContent(html_2d2bbf8641fcd22e6f2208f43cf7a990);
+        
+
+        marker_fa6cc8926bf02c83ecf4999515356c53.bindPopup(popup_8a38644df688d3fb0ded9124d45c3c26)
+        ;
+
+        
+    
+    
+            var marker_c754b5eed01d8f034b32b1a730c3aeab = L.marker(
+                [35.21607430947379, -97.44959473891487],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_7aa5d4b78bb8a5e0318e10614623d44c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_c754b5eed01d8f034b32b1a730c3aeab.setIcon(icon_7aa5d4b78bb8a5e0318e10614623d44c);
+        
+    
+        var popup_06a67ab004d84734502eb36086a82103 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_47d4ecc4bf4f6dee56a39a50ad9aaaa5 = $(`<div id="html_47d4ecc4bf4f6dee56a39a50ad9aaaa5" style="width: 100.0%; height: 100.0%;">Campus Station Apartments</div>`)[0];
+            popup_06a67ab004d84734502eb36086a82103.setContent(html_47d4ecc4bf4f6dee56a39a50ad9aaaa5);
+        
+
+        marker_c754b5eed01d8f034b32b1a730c3aeab.bindPopup(popup_06a67ab004d84734502eb36086a82103)
+        ;
+
+        
+    
+    
+            var marker_741b945f0316ca661926c29b397ce34e = L.marker(
+                [35.221076468948695, -97.45719543177712],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_d1bb18ef2304c6751e7633903208081e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_741b945f0316ca661926c29b397ce34e.setIcon(icon_d1bb18ef2304c6751e7633903208081e);
+        
+    
+        var popup_939b137bcef85ad43d3e7693fc033013 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1a5136fb1857a6fc20799db7e1a3bef2 = $(`<div id="html_1a5136fb1857a6fc20799db7e1a3bef2" style="width: 100.0%; height: 100.0%;">Norman High School</div>`)[0];
+            popup_939b137bcef85ad43d3e7693fc033013.setContent(html_1a5136fb1857a6fc20799db7e1a3bef2);
+        
+
+        marker_741b945f0316ca661926c29b397ce34e.bindPopup(popup_939b137bcef85ad43d3e7693fc033013)
+        ;
+
+        
+    
+    
+            var marker_417e8c23df39866bf5ca9483fca4cc2c = L.marker(
+                [35.24086877642278, -97.44931850472891],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_d724259337852bcda8a646d3f2dd880e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_417e8c23df39866bf5ca9483fca4cc2c.setIcon(icon_d724259337852bcda8a646d3f2dd880e);
+        
+    
+        var popup_9d2fdd3e16dc30d7dcf3029542f09193 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_7c9815f536049ab2ffdcad3a31775700 = $(`<div id="html_7c9815f536049ab2ffdcad3a31775700" style="width: 100.0%; height: 100.0%;">Norman North High School</div>`)[0];
+            popup_9d2fdd3e16dc30d7dcf3029542f09193.setContent(html_7c9815f536049ab2ffdcad3a31775700);
+        
+
+        marker_417e8c23df39866bf5ca9483fca4cc2c.bindPopup(popup_9d2fdd3e16dc30d7dcf3029542f09193)
+        ;
+
+        
+    
+    
+            var marker_73a638acb88cd3875e0a07047c1e7b8e = L.marker(
+                [35.19955034842106, -97.426899964599],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_75bfcc29d344f8f7f356083e253bb79d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_73a638acb88cd3875e0a07047c1e7b8e.setIcon(icon_75bfcc29d344f8f7f356083e253bb79d);
+        
+    
+        var popup_60f2462bcb3928e68a1b85336a6a411d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_908033ed152a2fa1800dfe0c3db2a410 = $(`<div id="html_908033ed152a2fa1800dfe0c3db2a410" style="width: 100.0%; height: 100.0%;">Classen Montessori School</div>`)[0];
+            popup_60f2462bcb3928e68a1b85336a6a411d.setContent(html_908033ed152a2fa1800dfe0c3db2a410);
+        
+
+        marker_73a638acb88cd3875e0a07047c1e7b8e.bindPopup(popup_60f2462bcb3928e68a1b85336a6a411d)
+        ;
+
+        
+    
+    
+            var marker_b60f032d61374f65d61c3988065d2ca2 = L.marker(
+                [35.198919117503145, -97.39849000594837],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_ebe762c5904f4a5a128cd4e7dbe4cc22 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_b60f032d61374f65d61c3988065d2ca2.setIcon(icon_ebe762c5904f4a5a128cd4e7dbe4cc22);
+        
+    
+        var popup_09592b1de4a9a134545679845df675d1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_83eedc4a6478aec7554464aa9572111c = $(`<div id="html_83eedc4a6478aec7554464aa9572111c" style="width: 100.0%; height: 100.0%;">Ronald Reagan Elementary School</div>`)[0];
+            popup_09592b1de4a9a134545679845df675d1.setContent(html_83eedc4a6478aec7554464aa9572111c);
+        
+
+        marker_b60f032d61374f65d61c3988065d2ca2.bindPopup(popup_09592b1de4a9a134545679845df675d1)
+        ;
+
+        
+    
+    
+            var marker_fa2ab02de2fbd2894f74f064a1b4c431 = L.marker(
+                [35.199059391464395, -97.43951707614475],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_7c50547e35599ccd674aee232b3c679e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_fa2ab02de2fbd2894f74f064a1b4c431.setIcon(icon_7c50547e35599ccd674aee232b3c679e);
+        
+    
+        var popup_797271f128c5f1d685069d1c363a9d0a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a7d12d32464dc6fee43baf2170c2d7ce = $(`<div id="html_a7d12d32464dc6fee43baf2170c2d7ce" style="width: 100.0%; height: 100.0%;">Madison Elementary School</div>`)[0];
+            popup_797271f128c5f1d685069d1c363a9d0a.setContent(html_a7d12d32464dc6fee43baf2170c2d7ce);
+        
+
+        marker_fa2ab02de2fbd2894f74f064a1b4c431.bindPopup(popup_797271f128c5f1d685069d1c363a9d0a)
+        ;
+
+        
+    
+    
+            var marker_00013193d399befeb5dc27a2cfbe5e63 = L.marker(
+                [35.19933993866017, -97.46706872788751],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_8f556a5d36d0bfb0e0a2f79556ee539d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_00013193d399befeb5dc27a2cfbe5e63.setIcon(icon_8f556a5d36d0bfb0e0a2f79556ee539d);
+        
+    
+        var popup_496d7b0e82f1f1f4b60560e69aa82897 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_07e1f45bb40e0177816b0cd7acd51453 = $(`<div id="html_07e1f45bb40e0177816b0cd7acd51453" style="width: 100.0%; height: 100.0%;">Monroe Elementary School</div>`)[0];
+            popup_496d7b0e82f1f1f4b60560e69aa82897.setContent(html_07e1f45bb40e0177816b0cd7acd51453);
+        
+
+        marker_00013193d399befeb5dc27a2cfbe5e63.bindPopup(popup_496d7b0e82f1f1f4b60560e69aa82897)
+        ;
+
+        
+    
+    
+            var marker_070e13c2236016f50812c21585a40fc6 = L.marker(
+                [35.209158480283655, -97.45136171139256],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_442dc34f95ff7fb0c04e69dfd214be21 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_070e13c2236016f50812c21585a40fc6.setIcon(icon_442dc34f95ff7fb0c04e69dfd214be21);
+        
+    
+        var popup_9ed58a5e0c8c53a27142a30f9be58d5b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d405a15039a7180c1da13f3a19480a32 = $(`<div id="html_d405a15039a7180c1da13f3a19480a32" style="width: 100.0%; height: 100.0%;">McKinley Elementary School</div>`)[0];
+            popup_9ed58a5e0c8c53a27142a30f9be58d5b.setContent(html_d405a15039a7180c1da13f3a19480a32);
+        
+
+        marker_070e13c2236016f50812c21585a40fc6.bindPopup(popup_9ed58a5e0c8c53a27142a30f9be58d5b)
+        ;
+
+        
+    
+    
+            var marker_261bf17827b6bdc0cfea672071c3a76f = L.marker(
+                [35.214067305778094, -97.46054559530681],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_a5758d0a0068962369dc076b5a08589d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_261bf17827b6bdc0cfea672071c3a76f.setIcon(icon_a5758d0a0068962369dc076b5a08589d);
+        
+    
+        var popup_d73217ff1805d6efab308f0a0a9ac440 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_25fc4ffa6e62df3a0f1c817c8d841900 = $(`<div id="html_25fc4ffa6e62df3a0f1c817c8d841900" style="width: 100.0%; height: 100.0%;">Jackson Elementary School</div>`)[0];
+            popup_d73217ff1805d6efab308f0a0a9ac440.setContent(html_25fc4ffa6e62df3a0f1c817c8d841900);
+        
+
+        marker_261bf17827b6bdc0cfea672071c3a76f.bindPopup(popup_d73217ff1805d6efab308f0a0a9ac440)
+        ;
+
+        
+    
+    
+            var marker_9d290dda52dd65b7104fd63ac1b84c9c = L.marker(
+                [35.21091166631767, -97.41402536090004],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_0223be0007fe8b5c5387fe8ab74a606e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_9d290dda52dd65b7104fd63ac1b84c9c.setIcon(icon_0223be0007fe8b5c5387fe8ab74a606e);
+        
+    
+        var popup_d8cf1e52c79de89fa3b213694f1c1224 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5db9c92f6b676d390c0f1fc41ad116bd = $(`<div id="html_5db9c92f6b676d390c0f1fc41ad116bd" style="width: 100.0%; height: 100.0%;">Kennedy Elementary School</div>`)[0];
+            popup_d8cf1e52c79de89fa3b213694f1c1224.setContent(html_5db9c92f6b676d390c0f1fc41ad116bd);
+        
+
+        marker_9d290dda52dd65b7104fd63ac1b84c9c.bindPopup(popup_d8cf1e52c79de89fa3b213694f1c1224)
+        ;
+
+        
+    
+    
+            var marker_7b0352271f7cd13c27c854888fbe3595 = L.marker(
+                [35.215469772832186, -97.4327364514917],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_73f49b1ad5112f1d6e61332e67caccb6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_7b0352271f7cd13c27c854888fbe3595.setIcon(icon_73f49b1ad5112f1d6e61332e67caccb6);
+        
+    
+        var popup_367a6589ffd39fcfe95bfe1a88118a80 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e6761dd950740ad09b9a82b432a7b8e3 = $(`<div id="html_e6761dd950740ad09b9a82b432a7b8e3" style="width: 100.0%; height: 100.0%;">Lincoln Elementary School</div>`)[0];
+            popup_367a6589ffd39fcfe95bfe1a88118a80.setContent(html_e6761dd950740ad09b9a82b432a7b8e3);
+        
+
+        marker_7b0352271f7cd13c27c854888fbe3595.bindPopup(popup_367a6589ffd39fcfe95bfe1a88118a80)
+        ;
+
+        
+    
+    
+            var marker_85a6144c7ee4ffa22364c879f116a4eb = L.marker(
+                [35.21748273712066, -97.4502228839019],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_9266beb14d86774b2f57190d957c5287 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_85a6144c7ee4ffa22364c879f116a4eb.setIcon(icon_9266beb14d86774b2f57190d957c5287);
+        
+    
+        var popup_559eec19647f78944e3e8785cfc13672 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b6b88a5bd53cef8a38ecae71ac127ab2 = $(`<div id="html_b6b88a5bd53cef8a38ecae71ac127ab2" style="width: 100.0%; height: 100.0%;">NPS Admin Center</div>`)[0];
+            popup_559eec19647f78944e3e8785cfc13672.setContent(html_b6b88a5bd53cef8a38ecae71ac127ab2);
+        
+
+        marker_85a6144c7ee4ffa22364c879f116a4eb.bindPopup(popup_559eec19647f78944e3e8785cfc13672)
+        ;
+
+        
+    
+    
+            var marker_3dafb0cea31a0ca39679943da938d18c = L.marker(
+                [35.21973419273921, -97.46619691217049],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_f3dd2221999d86e19824b5bd2f91a6aa = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_3dafb0cea31a0ca39679943da938d18c.setIcon(icon_f3dd2221999d86e19824b5bd2f91a6aa);
+        
+    
+        var popup_cde455901c34cb37f1971f0305d619e1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ae5d5a53ecc0fc006e27e08c6ba6435b = $(`<div id="html_ae5d5a53ecc0fc006e27e08c6ba6435b" style="width: 100.0%; height: 100.0%;">Rose Rock School</div>`)[0];
+            popup_cde455901c34cb37f1971f0305d619e1.setContent(html_ae5d5a53ecc0fc006e27e08c6ba6435b);
+        
+
+        marker_3dafb0cea31a0ca39679943da938d18c.bindPopup(popup_cde455901c34cb37f1971f0305d619e1)
+        ;
+
+        
+    
+    
+            var marker_97d4604e35063ef1ae62ea6fdb122a91 = L.marker(
+                [35.22541120467197, -97.46639078806703],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_6ba7c5ad489384282b4ad28816231a41 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_97d4604e35063ef1ae62ea6fdb122a91.setIcon(icon_6ba7c5ad489384282b4ad28816231a41);
+        
+    
+        var popup_44788070ea23794ba61c2528aaeb9c8a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8cf7a633b3f41ac629db757969794b41 = $(`<div id="html_8cf7a633b3f41ac629db757969794b41" style="width: 100.0%; height: 100.0%;">Cleveland Elementary School</div>`)[0];
+            popup_44788070ea23794ba61c2528aaeb9c8a.setContent(html_8cf7a633b3f41ac629db757969794b41);
+        
+
+        marker_97d4604e35063ef1ae62ea6fdb122a91.bindPopup(popup_44788070ea23794ba61c2528aaeb9c8a)
+        ;
+
+        
+    
+    
+            var marker_3f9321c465382c48c44700e449847a77 = L.marker(
+                [35.22842605758476, -97.45480364496086],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_e53cae7206bba08ae400bd7b424b6a10 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_3f9321c465382c48c44700e449847a77.setIcon(icon_e53cae7206bba08ae400bd7b424b6a10);
+        
+    
+        var popup_46ecd936d9d64ed5898eefca164ddcaf = L.popup({"maxWidth": "100%"});
+
+        
+            var html_dec4e4d59f483338bf87b5a27e03229b = $(`<div id="html_dec4e4d59f483338bf87b5a27e03229b" style="width: 100.0%; height: 100.0%;">Adams Elementary School</div>`)[0];
+            popup_46ecd936d9d64ed5898eefca164ddcaf.setContent(html_dec4e4d59f483338bf87b5a27e03229b);
+        
+
+        marker_3f9321c465382c48c44700e449847a77.bindPopup(popup_46ecd936d9d64ed5898eefca164ddcaf)
+        ;
+
+        
+    
+    
+            var marker_312a348773b46ca10d8fc8d2d8a3d235 = L.marker(
+                [35.2285312248461, -97.44330233239536],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_1ee43fb033fa40fbf4823ea5f2f4a4a5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_312a348773b46ca10d8fc8d2d8a3d235.setIcon(icon_1ee43fb033fa40fbf4823ea5f2f4a4a5);
+        
+    
+        var popup_92b053a0523250a247a503252fad0621 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2751d468f015ea896bdcf778af75a240 = $(`<div id="html_2751d468f015ea896bdcf778af75a240" style="width: 100.0%; height: 100.0%;">Wilson Elementary School</div>`)[0];
+            popup_92b053a0523250a247a503252fad0621.setContent(html_2751d468f015ea896bdcf778af75a240);
+        
+
+        marker_312a348773b46ca10d8fc8d2d8a3d235.bindPopup(popup_92b053a0523250a247a503252fad0621)
+        ;
+
+        
+    
+    
+            var marker_e6f8af14c2289b2e869ed6160cee95e7 = L.marker(
+                [35.225235919214406, -97.43587797801891],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_6e6d1c42fa163677d2d5bb22f0a38f6e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_e6f8af14c2289b2e869ed6160cee95e7.setIcon(icon_6e6d1c42fa163677d2d5bb22f0a38f6e);
+        
+    
+        var popup_33a1ad2a91bbffd53f5ce11fb5e48dca = L.popup({"maxWidth": "100%"});
+
+        
+            var html_7ad4fa746f8dbb8cd542a8870bbeb3e5 = $(`<div id="html_7ad4fa746f8dbb8cd542a8870bbeb3e5" style="width: 100.0%; height: 100.0%;">Longfellow Middle School</div>`)[0];
+            popup_33a1ad2a91bbffd53f5ce11fb5e48dca.setContent(html_7ad4fa746f8dbb8cd542a8870bbeb3e5);
+        
+
+        marker_e6f8af14c2289b2e869ed6160cee95e7.bindPopup(popup_33a1ad2a91bbffd53f5ce11fb5e48dca)
+        ;
+
+        
+    
+    
+            var marker_2a4208676f9529070f71ff6069b1cd56 = L.marker(
+                [35.2265680801603, -97.43184393555191],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_ee5f5cb6701b492ca74acd503e63774e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_2a4208676f9529070f71ff6069b1cd56.setIcon(icon_ee5f5cb6701b492ca74acd503e63774e);
+        
+    
+        var popup_ba88152b8c9348cf77ff940f27f4fcef = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f268da9d9ccc6d484085ed78061a265a = $(`<div id="html_f268da9d9ccc6d484085ed78061a265a" style="width: 100.0%; height: 100.0%;">Jefferson Elementary School</div>`)[0];
+            popup_ba88152b8c9348cf77ff940f27f4fcef.setContent(html_f268da9d9ccc6d484085ed78061a265a);
+        
+
+        marker_2a4208676f9529070f71ff6069b1cd56.bindPopup(popup_ba88152b8c9348cf77ff940f27f4fcef)
+        ;
+
+        
+    
+    
+            var marker_845f2a1bc40ff8912cbad236bd569aa7 = L.marker(
+                [35.22771317520644, -97.49636846400607],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_ae7ea3faa0ad125d5e5b4a1d570d14ed = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_845f2a1bc40ff8912cbad236bd569aa7.setIcon(icon_ae7ea3faa0ad125d5e5b4a1d570d14ed);
+        
+    
+        var popup_0ebb523a196ae0479e5c75fef3415f56 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_52c704f5895039780607d199ac907391 = $(`<div id="html_52c704f5895039780607d199ac907391" style="width: 100.0%; height: 100.0%;">Truman Elementary School</div>`)[0];
+            popup_0ebb523a196ae0479e5c75fef3415f56.setContent(html_52c704f5895039780607d199ac907391);
+        
+
+        marker_845f2a1bc40ff8912cbad236bd569aa7.bindPopup(popup_0ebb523a196ae0479e5c75fef3415f56)
+        ;
+
+        
+    
+    
+            var marker_bbb5f219f7a6375e9443890c3d846399 = L.marker(
+                [35.26232851546757, -97.51137559389636],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_5e8bbd85f48605bad9f724f33d1274ee = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_bbb5f219f7a6375e9443890c3d846399.setIcon(icon_5e8bbd85f48605bad9f724f33d1274ee);
+        
+    
+        var popup_855766c5a5f09e0b0335d0aa0b0b1de7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0c77490b15fe3e5b3be11f002f3dce4b = $(`<div id="html_0c77490b15fe3e5b3be11f002f3dce4b" style="width: 100.0%; height: 100.0%;">Roosevelt Elementary School</div>`)[0];
+            popup_855766c5a5f09e0b0335d0aa0b0b1de7.setContent(html_0c77490b15fe3e5b3be11f002f3dce4b);
+        
+
+        marker_bbb5f219f7a6375e9443890c3d846399.bindPopup(popup_855766c5a5f09e0b0335d0aa0b0b1de7)
+        ;
+
+        
+    
+    
+            var marker_300534cc4496d2150e1a810d02420763 = L.marker(
+                [35.21269265905956, -97.45608975899901],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_1d7bb0e6cd5ffcae657711d71b987d6b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_300534cc4496d2150e1a810d02420763.setIcon(icon_1d7bb0e6cd5ffcae657711d71b987d6b);
+        
+    
+        var popup_c488fdfe62530063c99aa5a925d193eb = L.popup({"maxWidth": "100%"});
+
+        
+            var html_14f9e8db73f080aa8a48811fc294e4c3 = $(`<div id="html_14f9e8db73f080aa8a48811fc294e4c3" style="width: 100.0%; height: 100.0%;">Alcott Middle School</div>`)[0];
+            popup_c488fdfe62530063c99aa5a925d193eb.setContent(html_14f9e8db73f080aa8a48811fc294e4c3);
+        
+
+        marker_300534cc4496d2150e1a810d02420763.bindPopup(popup_c488fdfe62530063c99aa5a925d193eb)
+        ;
+
+        
+    
+    
+            var marker_f4559ffdedcb9ac8c6bcb10838573cc4 = L.marker(
+                [35.20830090223834, -97.46908707463722],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_1ee1540d82fe97c0ce8399b6c49bd25e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_f4559ffdedcb9ac8c6bcb10838573cc4.setIcon(icon_1ee1540d82fe97c0ce8399b6c49bd25e);
+        
+    
+        var popup_a3b74994597f8ebdf7eeb7fa56dbcbf6 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_011937b1069c63f2bcede7a3fc3850ca = $(`<div id="html_011937b1069c63f2bcede7a3fc3850ca" style="width: 100.0%; height: 100.0%;">Whittier Middle School</div>`)[0];
+            popup_a3b74994597f8ebdf7eeb7fa56dbcbf6.setContent(html_011937b1069c63f2bcede7a3fc3850ca);
+        
+
+        marker_f4559ffdedcb9ac8c6bcb10838573cc4.bindPopup(popup_a3b74994597f8ebdf7eeb7fa56dbcbf6)
+        ;
+
+        
+    
+    
+            var marker_bd8d314d2d85f2bde2ea262691f1e300 = L.marker(
+                [35.21652288787154, -97.41022076921821],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_854e46da8f3a3cca9195511b5adf4195 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_bd8d314d2d85f2bde2ea262691f1e300.setIcon(icon_854e46da8f3a3cca9195511b5adf4195);
+        
+    
+        var popup_367b5f8bb6be7c181f2ad37d82d3d790 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9f25dd633179092335e3de0bf3b52885 = $(`<div id="html_9f25dd633179092335e3de0bf3b52885" style="width: 100.0%; height: 100.0%;">Irving Middle School</div>`)[0];
+            popup_367b5f8bb6be7c181f2ad37d82d3d790.setContent(html_9f25dd633179092335e3de0bf3b52885);
+        
+
+        marker_bd8d314d2d85f2bde2ea262691f1e300.bindPopup(popup_367b5f8bb6be7c181f2ad37d82d3d790)
+        ;
+
+        
+    
+    
+            var marker_4b9d1d07a9fe1984c50e35dfd10ff7a9 = L.marker(
+                [35.229385623770746, -97.42635918088924],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_8977c573bbe455bbc71269c76595482a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_4b9d1d07a9fe1984c50e35dfd10ff7a9.setIcon(icon_8977c573bbe455bbc71269c76595482a);
+        
+    
+        var popup_1ed763535864cd2a12252ad1b5dd5a87 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_fb66d258d5df1f55b45b4ced5a177991 = $(`<div id="html_fb66d258d5df1f55b45b4ced5a177991" style="width: 100.0%; height: 100.0%;">Griffin Memorial Hospital</div>`)[0];
+            popup_1ed763535864cd2a12252ad1b5dd5a87.setContent(html_fb66d258d5df1f55b45b4ced5a177991);
+        
+
+        marker_4b9d1d07a9fe1984c50e35dfd10ff7a9.bindPopup(popup_1ed763535864cd2a12252ad1b5dd5a87)
+        ;
+
+        
+    
+    
+            var marker_bd9b57725c85a23b2622201387e5847e = L.marker(
+                [35.26000163594425, -97.48812436476491],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_ea0218346d924994dac4df7757db6de1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_bd9b57725c85a23b2622201387e5847e.setIcon(icon_ea0218346d924994dac4df7757db6de1);
+        
+    
+        var popup_b57d09195d690d97c5beecb4ec70aa11 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3357b90f07c96c1ce2a53b412d07379d = $(`<div id="html_3357b90f07c96c1ce2a53b412d07379d" style="width: 100.0%; height: 100.0%;">Norman Regional Hospital</div>`)[0];
+            popup_b57d09195d690d97c5beecb4ec70aa11.setContent(html_3357b90f07c96c1ce2a53b412d07379d);
+        
+
+        marker_bd9b57725c85a23b2622201387e5847e.bindPopup(popup_b57d09195d690d97c5beecb4ec70aa11)
+        ;
+
+        
+    
+    
+            var marker_94238fc3196ce3f6f1c8c38ac0da18f0 = L.marker(
+                [35.230342495739194, -97.43987115786264],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_88bd217dda8a7c0806148c4025c460ee = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_94238fc3196ce3f6f1c8c38ac0da18f0.setIcon(icon_88bd217dda8a7c0806148c4025c460ee);
+        
+    
+        var popup_ec95190a1a18f4d771870625165fa13c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b9120f8385fe6384d9f78cf2028309c0 = $(`<div id="html_b9120f8385fe6384d9f78cf2028309c0" style="width: 100.0%; height: 100.0%;">Norman Regional Hospital</div>`)[0];
+            popup_ec95190a1a18f4d771870625165fa13c.setContent(html_b9120f8385fe6384d9f78cf2028309c0);
+        
+
+        marker_94238fc3196ce3f6f1c8c38ac0da18f0.bindPopup(popup_ec95190a1a18f4d771870625165fa13c)
+        ;
+
+        
+    
+    
+            var marker_38e593785ad49d23503053efa9c34d37 = L.marker(
+                [35.23849512708629, -97.44131804756627],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_4f3134451d727bf3dcf7dfc461a00266 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_38e593785ad49d23503053efa9c34d37.setIcon(icon_4f3134451d727bf3dcf7dfc461a00266);
+        
+    
+        var popup_6913e5ee47d49c13e40f17559b93f5d0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6805cf3bc29b33a550fd6be3bc61cef5 = $(`<div id="html_6805cf3bc29b33a550fd6be3bc61cef5" style="width: 100.0%; height: 100.0%;">Norman Masonic Lodge</div>`)[0];
+            popup_6913e5ee47d49c13e40f17559b93f5d0.setContent(html_6805cf3bc29b33a550fd6be3bc61cef5);
+        
+
+        marker_38e593785ad49d23503053efa9c34d37.bindPopup(popup_6913e5ee47d49c13e40f17559b93f5d0)
+        ;
+
+        
+    
+    
+            var marker_78c551620f0f04509b8e6da4d0b79b09 = L.marker(
+                [35.22091056656336, -97.44120185689545],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_37e3e5c7a08f411e1d65a41b2d0dd4c9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_78c551620f0f04509b8e6da4d0b79b09.setIcon(icon_37e3e5c7a08f411e1d65a41b2d0dd4c9);
+        
+    
+        var popup_329ec018b06579ae987aec5b7ce03bea = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ce6b208f019d6742159c4adc197b33f6 = $(`<div id="html_ce6b208f019d6742159c4adc197b33f6" style="width: 100.0%; height: 100.0%;">Old Masonic Lodge Location</div>`)[0];
+            popup_329ec018b06579ae987aec5b7ce03bea.setContent(html_ce6b208f019d6742159c4adc197b33f6);
+        
+
+        marker_78c551620f0f04509b8e6da4d0b79b09.bindPopup(popup_329ec018b06579ae987aec5b7ce03bea)
+        ;
+
+        
+    
+    
+            var marker_db29b9944bd37a4d0163d57171323e76 = L.marker(
+                [35.218346526354416, -97.48548091913744],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_3cae30b6a560894390e95171a1e1f3a7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_db29b9944bd37a4d0163d57171323e76.setIcon(icon_3cae30b6a560894390e95171a1e1f3a7);
+        
+    
+        var popup_041caedcb49919d034b758ceaf6843aa = L.popup({"maxWidth": "100%"});
+
+        
+            var html_796897b8e974d25241c4671c676607ef = $(`<div id="html_796897b8e974d25241c4671c676607ef" style="width: 100.0%; height: 100.0%;">Norman Businesses</div>`)[0];
+            popup_041caedcb49919d034b758ceaf6843aa.setContent(html_796897b8e974d25241c4671c676607ef);
+        
+
+        marker_db29b9944bd37a4d0163d57171323e76.bindPopup(popup_041caedcb49919d034b758ceaf6843aa)
+        ;
+
+        
+    
+    
+            var marker_980109feb78e88128a7dc2ee49a206fb = L.marker(
+                [35.232960444965144, -97.3707547459203],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_b112bc52105c9a6ff34306429520b32d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_980109feb78e88128a7dc2ee49a206fb.setIcon(icon_b112bc52105c9a6ff34306429520b32d);
+        
+    
+        var popup_9d1770fbda64bc09d331697139d3f071 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_51f3dc05ceecad168d828a60a4280172 = $(`<div id="html_51f3dc05ceecad168d828a60a4280172" style="width: 100.0%; height: 100.0%;">East Norman</div>`)[0];
+            popup_9d1770fbda64bc09d331697139d3f071.setContent(html_51f3dc05ceecad168d828a60a4280172);
+        
+
+        marker_980109feb78e88128a7dc2ee49a206fb.bindPopup(popup_9d1770fbda64bc09d331697139d3f071)
+        ;
+
+        
+    
+    
+            var marker_01faef08b80c82ffee2012809e21dbb1 = L.marker(
+                [35.175018987271315, -97.42373363810172],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_8fa4a51f7ed347049902fda4bac4d7ca = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_01faef08b80c82ffee2012809e21dbb1.setIcon(icon_8fa4a51f7ed347049902fda4bac4d7ca);
+        
+    
+        var popup_dfd7ce301d88ac8bbbb241f21d5e4d19 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c2117416230d288e59e324ef6d6bc4c7 = $(`<div id="html_c2117416230d288e59e324ef6d6bc4c7" style="width: 100.0%; height: 100.0%;">South Norman</div>`)[0];
+            popup_dfd7ce301d88ac8bbbb241f21d5e4d19.setContent(html_c2117416230d288e59e324ef6d6bc4c7);
+        
+
+        marker_01faef08b80c82ffee2012809e21dbb1.bindPopup(popup_dfd7ce301d88ac8bbbb241f21d5e4d19)
+        ;
+
+        
+    
+    
+            var marker_23afd3887410012f7ce07798a31ca25a = L.marker(
+                [35.29874725729812, -97.48177034449269],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_47b112d585a9b0b79ad336dbda447594 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_23afd3887410012f7ce07798a31ca25a.setIcon(icon_47b112d585a9b0b79ad336dbda447594);
+        
+    
+        var popup_76324a84683982d6a8c7e671ba5eba15 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_163c38d7a9a9442c4d5ebf4d819eccb2 = $(`<div id="html_163c38d7a9a9442c4d5ebf4d819eccb2" style="width: 100.0%; height: 100.0%;">Quest Church</div>`)[0];
+            popup_76324a84683982d6a8c7e671ba5eba15.setContent(html_163c38d7a9a9442c4d5ebf4d819eccb2);
+        
+
+        marker_23afd3887410012f7ce07798a31ca25a.bindPopup(popup_76324a84683982d6a8c7e671ba5eba15)
+        ;
+
+        
+    
+    
+            var marker_15a8befa5577f16f0d6a06138e77667b = L.marker(
+                [35.27828985800785, -97.4958465777818],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_4488bddd59f954722be5929c8c5ee8eb = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_15a8befa5577f16f0d6a06138e77667b.setIcon(icon_4488bddd59f954722be5929c8c5ee8eb);
+        
+    
+        var popup_b42614749254082190fba778976b3052 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1834e2632ce88ff01916980945fb5538 = $(`<div id="html_1834e2632ce88ff01916980945fb5538" style="width: 100.0%; height: 100.0%;">Christ Church Norman</div>`)[0];
+            popup_b42614749254082190fba778976b3052.setContent(html_1834e2632ce88ff01916980945fb5538);
+        
+
+        marker_15a8befa5577f16f0d6a06138e77667b.bindPopup(popup_b42614749254082190fba778976b3052)
+        ;
+
+        
+    
+    
+            var marker_3a673fcde63d20883af8dc11300f3bae = L.marker(
+                [35.2766081980326, -97.47696382580858],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_9508a2c5e588e9ace7298be58b57c674 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_3a673fcde63d20883af8dc11300f3bae.setIcon(icon_9508a2c5e588e9ace7298be58b57c674);
+        
+    
+        var popup_b858e5f5fc1d03a92b31f4db7ffda9b0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_cb9c8e4a2d928f579bc1b642b789f99f = $(`<div id="html_cb9c8e4a2d928f579bc1b642b789f99f" style="width: 100.0%; height: 100.0%;">Victory Family Church</div>`)[0];
+            popup_b858e5f5fc1d03a92b31f4db7ffda9b0.setContent(html_cb9c8e4a2d928f579bc1b642b789f99f);
+        
+
+        marker_3a673fcde63d20883af8dc11300f3bae.bindPopup(popup_b858e5f5fc1d03a92b31f4db7ffda9b0)
+        ;
+
+        
+    
+    
+            var marker_520b29fe3bf844f6bc31624d907a2b40 = L.marker(
+                [35.27828985800785, -97.43919832186214],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_ff8f5780fc85e3b0ecaa2669a730c6dc = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_520b29fe3bf844f6bc31624d907a2b40.setIcon(icon_ff8f5780fc85e3b0ecaa2669a730c6dc);
+        
+    
+        var popup_a0d28d54b73034ef60bfd0957ad59914 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f40e2ead8923d1d4cf44f99bfad4b345 = $(`<div id="html_f40e2ead8923d1d4cf44f99bfad4b345" style="width: 100.0%; height: 100.0%;">The Well Church</div>`)[0];
+            popup_a0d28d54b73034ef60bfd0957ad59914.setContent(html_f40e2ead8923d1d4cf44f99bfad4b345);
+        
+
+        marker_520b29fe3bf844f6bc31624d907a2b40.bindPopup(popup_a0d28d54b73034ef60bfd0957ad59914)
+        ;
+
+        
+    
+    
+            var marker_5850253efa90afa73e86f371b2a20448 = L.marker(
+                [35.268479682590986, -97.42855531620451],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_c9603ea25da0f21490462216e1278bfd = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_5850253efa90afa73e86f371b2a20448.setIcon(icon_c9603ea25da0f21490462216e1278bfd);
+        
+    
+        var popup_b13179bb1e574dfd292d2d95a14b78bc = L.popup({"maxWidth": "100%"});
+
+        
+            var html_de056865bda38ab56d2cc0794e409366 = $(`<div id="html_de056865bda38ab56d2cc0794e409366" style="width: 100.0%; height: 100.0%;">Calvary Church</div>`)[0];
+            popup_b13179bb1e574dfd292d2d95a14b78bc.setContent(html_de056865bda38ab56d2cc0794e409366);
+        
+
+        marker_5850253efa90afa73e86f371b2a20448.bindPopup(popup_b13179bb1e574dfd292d2d95a14b78bc)
+        ;
+
+        
+    
+    
+            var marker_63e74c15d9348806a85cae1576842369 = L.marker(
+                [35.26539623922759, -97.45121461857237],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_5127a44d80826fdf392b1b31021f6a04 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_63e74c15d9348806a85cae1576842369.setIcon(icon_5127a44d80826fdf392b1b31021f6a04);
+        
+    
+        var popup_449b7419613a422e0dbb7d79f6a0e0f3 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_649521f5cec1f2efc808e8f845c84f2a = $(`<div id="html_649521f5cec1f2efc808e8f845c84f2a" style="width: 100.0%; height: 100.0%;">LifeSpring Church</div>`)[0];
+            popup_449b7419613a422e0dbb7d79f6a0e0f3.setContent(html_649521f5cec1f2efc808e8f845c84f2a);
+        
+
+        marker_63e74c15d9348806a85cae1576842369.bindPopup(popup_449b7419613a422e0dbb7d79f6a0e0f3)
+        ;
+
+        
+    
+    
+            var marker_2606f1f665d173380e1bb7192eccb5de = L.marker(
+                [35.26287333464818, -97.52605898093896],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_328baffe6ad0fdfb2bf6bbc1b9d21ee1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_2606f1f665d173380e1bb7192eccb5de.setIcon(icon_328baffe6ad0fdfb2bf6bbc1b9d21ee1);
+        
+    
+        var popup_e5e05de9a6c6c103cca05ad1076b3593 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0d690c86530849584ee34fe8cc576b89 = $(`<div id="html_0d690c86530849584ee34fe8cc576b89" style="width: 100.0%; height: 100.0%;">Cross Church</div>`)[0];
+            popup_e5e05de9a6c6c103cca05ad1076b3593.setContent(html_0d690c86530849584ee34fe8cc576b89);
+        
+
+        marker_2606f1f665d173380e1bb7192eccb5de.bindPopup(popup_e5e05de9a6c6c103cca05ad1076b3593)
+        ;
+
+        
+    
+    
+            var marker_cf86108ad73ece65176457d40c745691 = L.marker(
+                [35.239322437651865, -97.5040863240974],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_bd8b9933c634ee8106787cba6966fc54 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_cf86108ad73ece65176457d40c745691.setIcon(icon_bd8b9933c634ee8106787cba6966fc54);
+        
+    
+        var popup_674041fa7971e91943e1afdeae1acf77 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_cc81ae3a202d18a2a10bafda5b0b39fe = $(`<div id="html_cc81ae3a202d18a2a10bafda5b0b39fe" style="width: 100.0%; height: 100.0%;">Paradigm Church at Brookhaven</div>`)[0];
+            popup_674041fa7971e91943e1afdeae1acf77.setContent(html_cc81ae3a202d18a2a10bafda5b0b39fe);
+        
+
+        marker_cf86108ad73ece65176457d40c745691.bindPopup(popup_674041fa7971e91943e1afdeae1acf77)
+        ;
+
+        
+    
+    
+            var marker_d3bb7dffbcd6c5e9545fc507f2d04e2d = L.marker(
+                [35.269040296049326, -97.49893648265017],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_92b7aa25c343d7fddd2f858f366cddd8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_d3bb7dffbcd6c5e9545fc507f2d04e2d.setIcon(icon_92b7aa25c343d7fddd2f858f366cddd8);
+        
+    
+        var popup_2a66d3744b176c593f78a7389380c65f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_7fcddda28edb5d7f6f13982a8e1e9351 = $(`<div id="html_7fcddda28edb5d7f6f13982a8e1e9351" style="width: 100.0%; height: 100.0%;">St. Mark the Evangelist Catholic Church</div>`)[0];
+            popup_2a66d3744b176c593f78a7389380c65f.setContent(html_7fcddda28edb5d7f6f13982a8e1e9351);
+        
+
+        marker_d3bb7dffbcd6c5e9545fc507f2d04e2d.bindPopup(popup_2a66d3744b176c593f78a7389380c65f)
+        ;
+
+        
+    
+    
+            var marker_daf43b737eb270acaf82a39b1465ae45 = L.marker(
+                [35.26315366125836, -97.4951599322555],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_c7f9349b7f787130b3f2ed4e6772b1ea = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_daf43b737eb270acaf82a39b1465ae45.setIcon(icon_c7f9349b7f787130b3f2ed4e6772b1ea);
+        
+    
+        var popup_6df7d5a11f3206156df5351edb7b9ad9 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_be16428e7fc85e3d2064e82cb65cd3ef = $(`<div id="html_be16428e7fc85e3d2064e82cb65cd3ef" style="width: 100.0%; height: 100.0%;">Redeemer Church</div>`)[0];
+            popup_6df7d5a11f3206156df5351edb7b9ad9.setContent(html_be16428e7fc85e3d2064e82cb65cd3ef);
+        
+
+        marker_daf43b737eb270acaf82a39b1465ae45.bindPopup(popup_6df7d5a11f3206156df5351edb7b9ad9)
+        ;
+
+        
+    
+    
+            var marker_3d58106dc520f93a54d4d650e7443df9 = L.marker(
+                [35.25838797699928, -97.48966676804513],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_f70c5fed371ce8f36888862a46d41708 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_3d58106dc520f93a54d4d650e7443df9.setIcon(icon_f70c5fed371ce8f36888862a46d41708);
+        
+    
+        var popup_f598c91a3dfb99cbf78ecd3ea6dda08c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d1adc393e1a1726fb25a50f8b141ec52 = $(`<div id="html_d1adc393e1a1726fb25a50f8b141ec52" style="width: 100.0%; height: 100.0%;">New Life Bible Church</div>`)[0];
+            popup_f598c91a3dfb99cbf78ecd3ea6dda08c.setContent(html_d1adc393e1a1726fb25a50f8b141ec52);
+        
+
+        marker_3d58106dc520f93a54d4d650e7443df9.bindPopup(popup_f598c91a3dfb99cbf78ecd3ea6dda08c)
+        ;
+
+        
+    
+    
+            var marker_5110b2881031f9f8b5ffa2b4eda46e3b = L.marker(
+                [35.23567704466252, -97.45087129580921],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_02afec3484bf3c3ad402e37c47103e60 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_5110b2881031f9f8b5ffa2b4eda46e3b.setIcon(icon_02afec3484bf3c3ad402e37c47103e60);
+        
+    
+        var popup_f975799416ecd98128d027e5f38bd58a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b4bc521a0718b298d880c3880f370e2f = $(`<div id="html_b4bc521a0718b298d880c3880f370e2f" style="width: 100.0%; height: 100.0%;">Seeker Church</div>`)[0];
+            popup_f975799416ecd98128d027e5f38bd58a.setContent(html_b4bc521a0718b298d880c3880f370e2f);
+        
+
+        marker_5110b2881031f9f8b5ffa2b4eda46e3b.bindPopup(popup_f975799416ecd98128d027e5f38bd58a)
+        ;
+
+        
+    
+    
+            var marker_ec1114770441b6d570e27e24dba9e3f9 = L.marker(
+                [35.229227101875196, -97.4591110421248],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_e155c8aa5d825786465b3c2684ecebbb = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_ec1114770441b6d570e27e24dba9e3f9.setIcon(icon_e155c8aa5d825786465b3c2684ecebbb);
+        
+    
+        var popup_345d07bd215e0700d865c5389eba66d1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_30289d737eecfe12961972fa309036c4 = $(`<div id="html_30289d737eecfe12961972fa309036c4" style="width: 100.0%; height: 100.0%;">River Church</div>`)[0];
+            popup_345d07bd215e0700d865c5389eba66d1.setContent(html_30289d737eecfe12961972fa309036c4);
+        
+
+        marker_ec1114770441b6d570e27e24dba9e3f9.bindPopup(popup_345d07bd215e0700d865c5389eba66d1)
+        ;
+
+        
+    
+    
+            var marker_8d6c3ed69aebd63a55ee4ca6101e9739 = L.marker(
+                [35.22025241539948, -97.45945436488796],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_74ff7c757b32cbf1dc09794f62041c80 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_8d6c3ed69aebd63a55ee4ca6101e9739.setIcon(icon_74ff7c757b32cbf1dc09794f62041c80);
+        
+    
+        var popup_0176a08ca81e0d577bb6e1a64fefebe8 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e01514cc3564626c0a1cae17b9d54f10 = $(`<div id="html_e01514cc3564626c0a1cae17b9d54f10" style="width: 100.0%; height: 100.0%;">NorthHaven Church</div>`)[0];
+            popup_0176a08ca81e0d577bb6e1a64fefebe8.setContent(html_e01514cc3564626c0a1cae17b9d54f10);
+        
+
+        marker_8d6c3ed69aebd63a55ee4ca6101e9739.bindPopup(popup_0176a08ca81e0d577bb6e1a64fefebe8)
+        ;
+
+        
+    
+    
+            var marker_2effb7d07f87f398023d89bd100fcd3d = L.marker(
+                [35.22445942327203, -97.44572145436199],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_7a70b78b79be17ae29736b6d303b4a98 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_2effb7d07f87f398023d89bd100fcd3d.setIcon(icon_7a70b78b79be17ae29736b6d303b4a98);
+        
+    
+        var popup_86c6a6b42b649f973fafc93992e65a9f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b07001a8b5fb64ff77ad8451c7326a1e = $(`<div id="html_b07001a8b5fb64ff77ad8451c7326a1e" style="width: 100.0%; height: 100.0%;">First Baptist Church Norman</div>`)[0];
+            popup_86c6a6b42b649f973fafc93992e65a9f.setContent(html_b07001a8b5fb64ff77ad8451c7326a1e);
+        
+
+        marker_2effb7d07f87f398023d89bd100fcd3d.bindPopup(popup_86c6a6b42b649f973fafc93992e65a9f)
+        ;
+
+        
+    
+    
+            var marker_3bcb9722599bc4016002f96284497ccc = L.marker(
+                [35.218397027984324, -97.44606477712513],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_5b0ee7560c513a07e1ff91e91af7c941 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_3bcb9722599bc4016002f96284497ccc.setIcon(icon_5b0ee7560c513a07e1ff91e91af7c941);
+        
+    
+        var popup_6c3138557e698defec3532409c0fc60f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_974cf781d06b743823edacf5f832531c = $(`<div id="html_974cf781d06b743823edacf5f832531c" style="width: 100.0%; height: 100.0%;">First Christian Church Norman</div>`)[0];
+            popup_6c3138557e698defec3532409c0fc60f.setContent(html_974cf781d06b743823edacf5f832531c);
+        
+
+        marker_3bcb9722599bc4016002f96284497ccc.bindPopup(popup_6c3138557e698defec3532409c0fc60f)
+        ;
+
+        
+    
+    
+            var marker_e3544612cddf4be08e2b20c54f82f90f = L.marker(
+                [35.21503118772773, -97.46735078844038],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_20205c9b40011d84fb1c9b1fdafc4e18 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_e3544612cddf4be08e2b20c54f82f90f.setIcon(icon_20205c9b40011d84fb1c9b1fdafc4e18);
+        
+    
+        var popup_539afa82cdbb446976e6505985c07e08 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6c7fb47b4d1c8db3e8b2112a09f5cee6 = $(`<div id="html_6c7fb47b4d1c8db3e8b2112a09f5cee6" style="width: 100.0%; height: 100.0%;">Summit Church Norman</div>`)[0];
+            popup_539afa82cdbb446976e6505985c07e08.setContent(html_6c7fb47b4d1c8db3e8b2112a09f5cee6);
+        
+
+        marker_e3544612cddf4be08e2b20c54f82f90f.bindPopup(popup_539afa82cdbb446976e6505985c07e08)
+        ;
+
+        
+    
+    
+            var marker_9aa7a9300f09c4c16e533221d30b0210 = L.marker(
+                [35.189081485282294, -97.47421724370338],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_6505b6378a3627acbea3a65ddf403317 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_9aa7a9300f09c4c16e533221d30b0210.setIcon(icon_6505b6378a3627acbea3a65ddf403317);
+        
+    
+        var popup_657dd4dc9f493a9782e705af320d5ea3 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_11a6d1d9342670e3b383013080d50bd4 = $(`<div id="html_11a6d1d9342670e3b383013080d50bd4" style="width: 100.0%; height: 100.0%;">The Church of Jesus Christ of Latter-Day Saints</div>`)[0];
+            popup_657dd4dc9f493a9782e705af320d5ea3.setContent(html_11a6d1d9342670e3b383013080d50bd4);
+        
+
+        marker_9aa7a9300f09c4c16e533221d30b0210.bindPopup(popup_657dd4dc9f493a9782e705af320d5ea3)
+        ;
+
+        
+    
+    
+            var marker_23238ef45acba408b57b4dd81042614d = L.marker(
+                [35.18844040712267, -97.41778753648047],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_8a20510a53b8db60b4fd63bf38df498e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_23238ef45acba408b57b4dd81042614d.setIcon(icon_8a20510a53b8db60b4fd63bf38df498e);
+        
+    
+        var popup_4f98a9d9bd84e262a3564709d2c830ec = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a0c45b2e01db143d6a18695e3d2be79e = $(`<div id="html_a0c45b2e01db143d6a18695e3d2be79e" style="width: 100.0%; height: 100.0%;">Life Church Norman</div>`)[0];
+            popup_4f98a9d9bd84e262a3564709d2c830ec.setContent(html_a0c45b2e01db143d6a18695e3d2be79e);
+        
+
+        marker_23238ef45acba408b57b4dd81042614d.bindPopup(popup_4f98a9d9bd84e262a3564709d2c830ec)
+        ;
+
+        
+    
+    
+            var marker_f239d0fc9d37c856361423b35088a0c5 = L.marker(
+                [35.190108754540155, -97.39614859722843],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_93b64d68ed024559b9308c7e46e63faa = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_f239d0fc9d37c856361423b35088a0c5.setIcon(icon_93b64d68ed024559b9308c7e46e63faa);
+        
+    
+        var popup_723e00e29d5ff9c74afdf1fda55d5bc0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ef09089408f33fbf126449b51c66aedb = $(`<div id="html_ef09089408f33fbf126449b51c66aedb" style="width: 100.0%; height: 100.0%;">CrossPointe Church</div>`)[0];
+            popup_723e00e29d5ff9c74afdf1fda55d5bc0.setContent(html_ef09089408f33fbf126449b51c66aedb);
+        
+
+        marker_f239d0fc9d37c856361423b35088a0c5.bindPopup(popup_723e00e29d5ff9c74afdf1fda55d5bc0)
+        ;
+
+        
+    
+    
+            var marker_338ce9b3e6b1816277cb4ce4ffbf5f68 = L.marker(
+                [35.190108754540155, -97.39614859722843],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_23e9328df54c6b9be5d448b6b268bd48 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_338ce9b3e6b1816277cb4ce4ffbf5f68.setIcon(icon_23e9328df54c6b9be5d448b6b268bd48);
+        
+    
+        var popup_e82402417b62a2700ecee86dff530262 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_63c87a080462cdf00a45616374682a77 = $(`<div id="html_63c87a080462cdf00a45616374682a77" style="width: 100.0%; height: 100.0%;">GraceWay Church</div>`)[0];
+            popup_e82402417b62a2700ecee86dff530262.setContent(html_63c87a080462cdf00a45616374682a77);
+        
+
+        marker_338ce9b3e6b1816277cb4ce4ffbf5f68.bindPopup(popup_e82402417b62a2700ecee86dff530262)
+        ;
+
+        
+    
+    
+            var marker_720c5ca98d8aad93f3e42cfab2279c21 = L.marker(
+                [35.24030997508018, -97.39676102003746],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_61fbfdc9c18e8a15ae7ce1555cbde40e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_720c5ca98d8aad93f3e42cfab2279c21.setIcon(icon_61fbfdc9c18e8a15ae7ce1555cbde40e);
+        
+    
+        var popup_bff226647cbd251a86e8512b2f7afa1f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_45ac041b119ed9a4baeb90dbceb38afb = $(`<div id="html_45ac041b119ed9a4baeb90dbceb38afb" style="width: 100.0%; height: 100.0%;">Wildwood Community Church</div>`)[0];
+            popup_bff226647cbd251a86e8512b2f7afa1f.setContent(html_45ac041b119ed9a4baeb90dbceb38afb);
+        
+
+        marker_720c5ca98d8aad93f3e42cfab2279c21.bindPopup(popup_bff226647cbd251a86e8512b2f7afa1f)
+        ;
+
+        
+    
+    
+            var marker_0e2fe778d89846055ab6269faaf0c62e = L.marker(
+                [35.20353930752167, -97.41879489267191],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_c58145f549368710867906c2252c0a85 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_0e2fe778d89846055ab6269faaf0c62e.setIcon(icon_c58145f549368710867906c2252c0a85);
+        
+    
+        var popup_2956f6849480da86e133258ed85bc274 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c1f7d11e78755508c2e2a009e0474a8f = $(`<div id="html_c1f7d11e78755508c2e2a009e0474a8f" style="width: 100.0%; height: 100.0%;">Antioch Norman</div>`)[0];
+            popup_2956f6849480da86e133258ed85bc274.setContent(html_c1f7d11e78755508c2e2a009e0474a8f);
+        
+
+        marker_0e2fe778d89846055ab6269faaf0c62e.bindPopup(popup_2956f6849480da86e133258ed85bc274)
+        ;
+
+        
+    
+    
+            var marker_ede32ebcc52b5a6744580275753a85f6 = L.marker(
+                [35.200413591898766, -97.43590030135977],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_51a27777127a6dac73a65df08e166bbe = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_ede32ebcc52b5a6744580275753a85f6.setIcon(icon_51a27777127a6dac73a65df08e166bbe);
+        
+    
+        var popup_6ec88081f99f7c65eb31aff47db5bd7c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_970d27461f0eb15c81f4733da10155c3 = $(`<div id="html_970d27461f0eb15c81f4733da10155c3" style="width: 100.0%; height: 100.0%;">St. Vincent de Paul Society of St Thomas More Catholic Church</div>`)[0];
+            popup_6ec88081f99f7c65eb31aff47db5bd7c.setContent(html_970d27461f0eb15c81f4733da10155c3);
+        
+
+        marker_ede32ebcc52b5a6744580275753a85f6.bindPopup(popup_6ec88081f99f7c65eb31aff47db5bd7c)
+        ;
+
+        
+    
+    
+            var marker_f1e83a4cd1ceee32d55b5137c991725b = L.marker(
+                [35.20000837598574, -97.42100966383734],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_e4487c7ad7059049ff4431900e7607ca = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_f1e83a4cd1ceee32d55b5137c991725b.setIcon(icon_e4487c7ad7059049ff4431900e7607ca);
+        
+    
+        var popup_054f5a0461f4409161fd0bf4f8908d03 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b709b1599fc0dd826dc0095de62816ca = $(`<div id="html_b709b1599fc0dd826dc0095de62816ca" style="width: 100.0%; height: 100.0%;">Christian Center Church</div>`)[0];
+            popup_054f5a0461f4409161fd0bf4f8908d03.setContent(html_b709b1599fc0dd826dc0095de62816ca);
+        
+
+        marker_f1e83a4cd1ceee32d55b5137c991725b.bindPopup(popup_054f5a0461f4409161fd0bf4f8908d03)
+        ;
+
+        
+    
+    
+            var marker_3417e29370eba5e910025fa58334ab9d = L.marker(
+                [35.1978341277663, -97.40367186429827],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_861db9a50e393d655d9e78d36e11aecb = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_3417e29370eba5e910025fa58334ab9d.setIcon(icon_861db9a50e393d655d9e78d36e11aecb);
+        
+    
+        var popup_9642e2779063a2f6ee0b01399690341b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_86be59c0699a9bf2edb765df0d722ac4 = $(`<div id="html_86be59c0699a9bf2edb765df0d722ac4" style="width: 100.0%; height: 100.0%;">Norman Church of Christ</div>`)[0];
+            popup_9642e2779063a2f6ee0b01399690341b.setContent(html_86be59c0699a9bf2edb765df0d722ac4);
+        
+
+        marker_3417e29370eba5e910025fa58334ab9d.bindPopup(popup_9642e2779063a2f6ee0b01399690341b)
+        ;
+
+        
+    
+    
+            var marker_f5e0db15d862fc988860de2f52f3ac64 = L.marker(
+                [35.204286565443006, -97.40126860495624],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_037202f27a5a0eb6f04e1da56321a34e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_f5e0db15d862fc988860de2f52f3ac64.setIcon(icon_037202f27a5a0eb6f04e1da56321a34e);
+        
+    
+        var popup_6cb0aa82c95aaf6251ad30978cbaa139 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e786e09b3ec19984831f954164c261a5 = $(`<div id="html_e786e09b3ec19984831f954164c261a5" style="width: 100.0%; height: 100.0%;">Norman First Assembly of God</div>`)[0];
+            popup_6cb0aa82c95aaf6251ad30978cbaa139.setContent(html_e786e09b3ec19984831f954164c261a5);
+        
+
+        marker_f5e0db15d862fc988860de2f52f3ac64.bindPopup(popup_6cb0aa82c95aaf6251ad30978cbaa139)
+        ;
+
+        
+    
+    
+            var marker_e0eed6b697888f037be1265526151f17 = L.marker(
+                [35.20730220291294, -97.40435850982459],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_ebe4de7c4f803665e1c277c6eb3c77bf = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_e0eed6b697888f037be1265526151f17.setIcon(icon_ebe4de7c4f803665e1c277c6eb3c77bf);
+        
+    
+        var popup_22dba16fbead839a0050651ffe8cc4e7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_38f868ae9b4a447a83cb0d606cd084b0 = $(`<div id="html_38f868ae9b4a447a83cb0d606cd084b0" style="width: 100.0%; height: 100.0%;">Heaven Bound Family Church</div>`)[0];
+            popup_22dba16fbead839a0050651ffe8cc4e7.setContent(html_38f868ae9b4a447a83cb0d606cd084b0);
+        
+
+        marker_e0eed6b697888f037be1265526151f17.bindPopup(popup_22dba16fbead839a0050651ffe8cc4e7)
+        ;
+
+        
+    
+    
+            var marker_42be72b28818cd0c2ada18a96a32192c = L.marker(
+                [35.20884504389342, -97.42504370630435],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_43f5939540796f00588eae20c84b45e8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_42be72b28818cd0c2ada18a96a32192c.setIcon(icon_43f5939540796f00588eae20c84b45e8);
+        
+    
+        var popup_891d25a4c8cf6366f88d4c08b7553118 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1b1defb62c2fad7e433db56be4803ba9 = $(`<div id="html_1b1defb62c2fad7e433db56be4803ba9" style="width: 100.0%; height: 100.0%;">Everlasting Life Baptist Church</div>`)[0];
+            popup_891d25a4c8cf6366f88d4c08b7553118.setContent(html_1b1defb62c2fad7e433db56be4803ba9);
+        
+
+        marker_42be72b28818cd0c2ada18a96a32192c.bindPopup(popup_891d25a4c8cf6366f88d4c08b7553118)
+        ;
+
+        
+    
+    
+            var marker_9980431338933f66176ef7f9fb983122 = L.marker(
+                [35.20828401420149, -97.4137998858112],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_238edd6120e96a18d67df918cb60eb6a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_9980431338933f66176ef7f9fb983122.setIcon(icon_238edd6120e96a18d67df918cb60eb6a);
+        
+    
+        var popup_3801844f7fbc1063e8e1fab87a61ca71 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2fc3434697dc8d7fdd1f21b886fc1012 = $(`<div id="html_2fc3434697dc8d7fdd1f21b886fc1012" style="width: 100.0%; height: 100.0%;">First American United Methodist Church</div>`)[0];
+            popup_3801844f7fbc1063e8e1fab87a61ca71.setContent(html_2fc3434697dc8d7fdd1f21b886fc1012);
+        
+
+        marker_9980431338933f66176ef7f9fb983122.bindPopup(popup_3801844f7fbc1063e8e1fab87a61ca71)
+        ;
+
+        
+    
+    
+            var marker_0d81d3e439fb5f40294f1ee3758018a4 = L.marker(
+                [35.21003485731895, -97.4400991380738],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_709cd8d7e33e8ecd38e830b417db72e3 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_0d81d3e439fb5f40294f1ee3758018a4.setIcon(icon_709cd8d7e33e8ecd38e830b417db72e3);
+        
+    
+        var popup_5be994ee425224b03238f38098452671 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_cd38ea3a102d3ab2198214cb70199b9d = $(`<div id="html_cd38ea3a102d3ab2198214cb70199b9d" style="width: 100.0%; height: 100.0%;">OKC International Christian Church</div>`)[0];
+            popup_5be994ee425224b03238f38098452671.setContent(html_cd38ea3a102d3ab2198214cb70199b9d);
+        
+
+        marker_0d81d3e439fb5f40294f1ee3758018a4.bindPopup(popup_5be994ee425224b03238f38098452671)
+        ;
+
+        
+    
+    
+            var marker_7d8c7307ab4c6aa7f9e2abf047f334b3 = L.marker(
+                [35.213383649809224, -97.44384639634994],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_64fc5fd525143152a5a6a756d391337d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_7d8c7307ab4c6aa7f9e2abf047f334b3.setIcon(icon_64fc5fd525143152a5a6a756d391337d);
+        
+    
+        var popup_24dcbd330e33a444a1443cd90ee06e21 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1034eb8900b71fa7a28414752af1e36f = $(`<div id="html_1034eb8900b71fa7a28414752af1e36f" style="width: 100.0%; height: 100.0%;">First Presbyterian Church</div>`)[0];
+            popup_24dcbd330e33a444a1443cd90ee06e21.setContent(html_1034eb8900b71fa7a28414752af1e36f);
+        
+
+        marker_7d8c7307ab4c6aa7f9e2abf047f334b3.bindPopup(popup_24dcbd330e33a444a1443cd90ee06e21)
+        ;
+
+        
+    
+    
+            var marker_a6e2bc93b13de8994ec62623c2967b99 = L.marker(
+                [35.216155074148716, -97.44705817139892],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_1ac7171c4588a981dd29568145656a22 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_a6e2bc93b13de8994ec62623c2967b99.setIcon(icon_1ac7171c4588a981dd29568145656a22);
+        
+    
+        var popup_0fa34b2b26717f62689e155ba9dd6684 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_80f01f91147819003d18b8ea3d6c6750 = $(`<div id="html_80f01f91147819003d18b8ea3d6c6750" style="width: 100.0%; height: 100.0%;">McFarlin Memorial United Methodist Church</div>`)[0];
+            popup_0fa34b2b26717f62689e155ba9dd6684.setContent(html_80f01f91147819003d18b8ea3d6c6750);
+        
+
+        marker_a6e2bc93b13de8994ec62623c2967b99.bindPopup(popup_0fa34b2b26717f62689e155ba9dd6684)
+        ;
+
+        
+    
+    
+            var marker_dd638f4049bf6042d94565bb03448782 = L.marker(
+                [35.215919211931116, -97.44128419378278],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_b1662af90eeb81441699361ea4edff22 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_dd638f4049bf6042d94565bb03448782.setIcon(icon_b1662af90eeb81441699361ea4edff22);
+        
+    
+        var popup_02e58c98e019aa6e2f78642d7cc0ae6a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_024cdc8bbc1f68ed9b3de5f46d2407c3 = $(`<div id="html_024cdc8bbc1f68ed9b3de5f46d2407c3" style="width: 100.0%; height: 100.0%;">Christian Science Church</div>`)[0];
+            popup_02e58c98e019aa6e2f78642d7cc0ae6a.setContent(html_024cdc8bbc1f68ed9b3de5f46d2407c3);
+        
+
+        marker_dd638f4049bf6042d94565bb03448782.bindPopup(popup_02e58c98e019aa6e2f78642d7cc0ae6a)
+        ;
+
+        
+    
+    
+            var marker_6603a5ffcaad9340367771a26fcfb581 = L.marker(
+                [35.218317324643195, -97.43261373122397],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_1d7ed3507ef18aaf9134a14dbf44ccc7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_6603a5ffcaad9340367771a26fcfb581.setIcon(icon_1d7ed3507ef18aaf9134a14dbf44ccc7);
+        
+    
+        var popup_94925c3ad5b1d2a050fa08f052be2406 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_33368d1da6c9ed69414c40b564505a6f = $(`<div id="html_33368d1da6c9ed69414c40b564505a6f" style="width: 100.0%; height: 100.0%;">Our Lady of Lebanon Maronite Catholic Church</div>`)[0];
+            popup_94925c3ad5b1d2a050fa08f052be2406.setContent(html_33368d1da6c9ed69414c40b564505a6f);
+        
+
+        marker_6603a5ffcaad9340367771a26fcfb581.bindPopup(popup_94925c3ad5b1d2a050fa08f052be2406)
+        ;
+
+        
+    
+    
+            var marker_32c4ea7cf97350cf6fa354fa20c31388 = L.marker(
+                [35.221973003990364, -97.43878466980121],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_4f32571e1cacd77adca22d40131e1a16 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_32c4ea7cf97350cf6fa354fa20c31388.setIcon(icon_4f32571e1cacd77adca22d40131e1a16);
+        
+    
+        var popup_279dfe22a3c812d9b0c4f3095bfe6f34 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3d2dc213a81a3ebb9b5b70387fb95b3b = $(`<div id="html_3d2dc213a81a3ebb9b5b70387fb95b3b" style="width: 100.0%; height: 100.0%;">Providence Road Church</div>`)[0];
+            popup_279dfe22a3c812d9b0c4f3095bfe6f34.setContent(html_3d2dc213a81a3ebb9b5b70387fb95b3b);
+        
+
+        marker_32c4ea7cf97350cf6fa354fa20c31388.bindPopup(popup_279dfe22a3c812d9b0c4f3095bfe6f34)
+        ;
+
+        
+    
+    
+            var marker_ba5a5faaea5334072d46adf551cab407 = L.marker(
+                [35.20259945378304, -97.44633331635953],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_39fa00aea347671776ee6c19c0377b29 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_ba5a5faaea5334072d46adf551cab407.setIcon(icon_39fa00aea347671776ee6c19c0377b29);
+        
+    
+        var popup_e0f5a1aedcc6fc4d244aab9d50b6dd9d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_98de1fb475bef1e7c031a5ccfa2c9555 = $(`<div id="html_98de1fb475bef1e7c031a5ccfa2c9555" style="width: 100.0%; height: 100.0%;">Grace Fellowship Church</div>`)[0];
+            popup_e0f5a1aedcc6fc4d244aab9d50b6dd9d.setContent(html_98de1fb475bef1e7c031a5ccfa2c9555);
+        
+
+        marker_ba5a5faaea5334072d46adf551cab407.bindPopup(popup_e0f5a1aedcc6fc4d244aab9d50b6dd9d)
+        ;
+
+        
+    
+    
+            var marker_35d56b3a40f68f4a0c9993c96d77555a = L.marker(
+                [35.20532589736598, -97.4645810105318],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_f7c9ec9a1400555187670f91b283f6a6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_35d56b3a40f68f4a0c9993c96d77555a.setIcon(icon_f7c9ec9a1400555187670f91b283f6a6);
+        
+    
+        var popup_dc9dfefc4673b2801a9e8cde8c887f95 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_fa38af25dc6bae11e9d7ecd60e38d746 = $(`<div id="html_fa38af25dc6bae11e9d7ecd60e38d746" style="width: 100.0%; height: 100.0%;">Bethel Baptist Church</div>`)[0];
+            popup_dc9dfefc4673b2801a9e8cde8c887f95.setContent(html_fa38af25dc6bae11e9d7ecd60e38d746);
+        
+
+        marker_35d56b3a40f68f4a0c9993c96d77555a.bindPopup(popup_dc9dfefc4673b2801a9e8cde8c887f95)
+        ;
+
+        
+    
+    
+            var marker_b2380e08074c61ba0010e07e26387e6f = L.marker(
+                [35.19620743628685, -97.47161237242624],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_02f25099328848bf8cf851e08af9b450 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_b2380e08074c61ba0010e07e26387e6f.setIcon(icon_02f25099328848bf8cf851e08af9b450);
+        
+    
+        var popup_b7e6644ca1c968f39044ddde452ce589 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_aee4036948ae9b1cbcabc8ebfa716544 = $(`<div id="html_aee4036948ae9b1cbcabc8ebfa716544" style="width: 100.0%; height: 100.0%;">Redeemed Christian Church of God</div>`)[0];
+            popup_b7e6644ca1c968f39044ddde452ce589.setContent(html_aee4036948ae9b1cbcabc8ebfa716544);
+        
+
+        marker_b2380e08074c61ba0010e07e26387e6f.bindPopup(popup_b7e6644ca1c968f39044ddde452ce589)
+        ;
+
+        
+    
+    
+            var marker_5e11fd688c347c839d69d1b404ca90e1 = L.marker(
+                [35.22511769863777, -97.47540923077456],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_a1c92a8647befdd0491f22bbfbc96fcd = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_5e11fd688c347c839d69d1b404ca90e1.setIcon(icon_a1c92a8647befdd0491f22bbfbc96fcd);
+        
+    
+        var popup_da376d76e83a1ad2900361cc35bcfa7e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1927bcca7c15cfbf0cd94628daf05890 = $(`<div id="html_1927bcca7c15cfbf0cd94628daf05890" style="width: 100.0%; height: 100.0%;">Ignite Church</div>`)[0];
+            popup_da376d76e83a1ad2900361cc35bcfa7e.setContent(html_1927bcca7c15cfbf0cd94628daf05890);
+        
+
+        marker_5e11fd688c347c839d69d1b404ca90e1.bindPopup(popup_da376d76e83a1ad2900361cc35bcfa7e)
+        ;
+
+        
+    
+    
+            var marker_b9bed8de41a74f53c900b32384de63e4 = L.marker(
+                [35.2303648761857, -97.47865709318364],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_5e7d0bf88525cc6ef6942308688b4ded = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_b9bed8de41a74f53c900b32384de63e4.setIcon(icon_5e7d0bf88525cc6ef6942308688b4ded);
+        
+    
+        var popup_aeb266032ae679f5dd33a90903574273 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c28cc5bebf9dcd90b211efd2fc08d2d3 = $(`<div id="html_c28cc5bebf9dcd90b211efd2fc08d2d3" style="width: 100.0%; height: 100.0%;">Grace Evangelical Lutheran Church</div>`)[0];
+            popup_aeb266032ae679f5dd33a90903574273.setContent(html_c28cc5bebf9dcd90b211efd2fc08d2d3);
+        
+
+        marker_b9bed8de41a74f53c900b32384de63e4.bindPopup(popup_aeb266032ae679f5dd33a90903574273)
+        ;
+
+        
+    
+    
+            var marker_8a9209967fa966bf6d13cc3517ae302a = L.marker(
+                [35.22817628484494, -97.47593405942746],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_1dc8befc7a411fd4e5e6208c6a711411 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_8a9209967fa966bf6d13cc3517ae302a.setIcon(icon_1dc8befc7a411fd4e5e6208c6a711411);
+        
+    
+        var popup_02cc3d602fbf1dc8b77e52dc0dea9826 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6b1718f4f4a476bc9e7a46aaf9672319 = $(`<div id="html_6b1718f4f4a476bc9e7a46aaf9672319" style="width: 100.0%; height: 100.0%;">New Generation Baptist Church</div>`)[0];
+            popup_02cc3d602fbf1dc8b77e52dc0dea9826.setContent(html_6b1718f4f4a476bc9e7a46aaf9672319);
+        
+
+        marker_8a9209967fa966bf6d13cc3517ae302a.bindPopup(popup_02cc3d602fbf1dc8b77e52dc0dea9826)
+        ;
+
+        
+    
+    
+            var marker_f8c486ca10cf30429f9856bfc4f7c24d = L.marker(
+                [35.22767838797409, -97.4602415149913],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_43fa8d01878352da9a188c8a1fbc7c8a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_f8c486ca10cf30429f9856bfc4f7c24d.setIcon(icon_43fa8d01878352da9a188c8a1fbc7c8a);
+        
+    
+        var popup_6e9ff70bcaa2ceee7f8e4616e46f6e2c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_98d587b12399de477eaaf5588aefe6d5 = $(`<div id="html_98d587b12399de477eaaf5588aefe6d5" style="width: 100.0%; height: 100.0%;">New Creation Global Methodist Church</div>`)[0];
+            popup_6e9ff70bcaa2ceee7f8e4616e46f6e2c.setContent(html_98d587b12399de477eaaf5588aefe6d5);
+        
+
+        marker_f8c486ca10cf30429f9856bfc4f7c24d.bindPopup(popup_6e9ff70bcaa2ceee7f8e4616e46f6e2c)
+        ;
+
+        
+    
+    
+            var marker_fe2af364ba4eaf0109a20a60bd191002 = L.marker(
+                [35.23256155694245, -97.44707146741403],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_95f4f4eee9b8747d9a27f4b66ce706a4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_fe2af364ba4eaf0109a20a60bd191002.setIcon(icon_95f4f4eee9b8747d9a27f4b66ce706a4);
+        
+    
+        var popup_77f08d46145368ed9c7a61d5c53d3891 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f67f6a7f394fe8319334d624593b12ab = $(`<div id="html_f67f6a7f394fe8319334d624593b12ab" style="width: 100.0%; height: 100.0%;">Goodrich Memorial United Methodist Church</div>`)[0];
+            popup_77f08d46145368ed9c7a61d5c53d3891.setContent(html_f67f6a7f394fe8319334d624593b12ab);
+        
+
+        marker_fe2af364ba4eaf0109a20a60bd191002.bindPopup(popup_77f08d46145368ed9c7a61d5c53d3891)
+        ;
+
+        
+    
+    
+            var marker_9dee93fdbfca639bc5f3f7563f597c55 = L.marker(
+                [35.277668423751265, -97.36656883643383],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_c0283e00457298cdd478503be8757dc9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_9dee93fdbfca639bc5f3f7563f597c55.setIcon(icon_c0283e00457298cdd478503be8757dc9);
+        
+    
+        var popup_f8fc70905420832b0a33a9b435bf12a7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9bdc7cc7d558d31aeb39713ca9905d76 = $(`<div id="html_9bdc7cc7d558d31aeb39713ca9905d76" style="width: 100.0%; height: 100.0%;">Pleasant Hill Freewill Baptist Church</div>`)[0];
+            popup_f8fc70905420832b0a33a9b435bf12a7.setContent(html_9bdc7cc7d558d31aeb39713ca9905d76);
+        
+
+        marker_9dee93fdbfca639bc5f3f7563f597c55.bindPopup(popup_f8fc70905420832b0a33a9b435bf12a7)
+        ;
+
+        
+    
+    
+            var marker_9b073a8602830583718d3403fc5e0d44 = L.marker(
+                [35.25877809736958, -97.49425862305753],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_b31320138b20dfe84fb34a4d80ff589c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_9b073a8602830583718d3403fc5e0d44.setIcon(icon_b31320138b20dfe84fb34a4d80ff589c);
+        
+    
+        var popup_2a786b10a22226e38b98fce0219a3520 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2d4130a5c0ca5077883c8f238f103709 = $(`<div id="html_2d4130a5c0ca5077883c8f238f103709" style="width: 100.0%; height: 100.0%;">Magnify Church</div>`)[0];
+            popup_2a786b10a22226e38b98fce0219a3520.setContent(html_2d4130a5c0ca5077883c8f238f103709);
+        
+
+        marker_9b073a8602830583718d3403fc5e0d44.bindPopup(popup_2a786b10a22226e38b98fce0219a3520)
+        ;
+
+        
+    
+    
+            var marker_6cbf9f610f4f1af32c7d079b03d885e2 = L.marker(
+                [35.29202819721337, -97.44218754391427],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_32964b1b06d4c4373b30a2dd470556fb = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_6cbf9f610f4f1af32c7d079b03d885e2.setIcon(icon_32964b1b06d4c4373b30a2dd470556fb);
+        
+    
+        var popup_1e45712f784cb0ed6744a1fc47cd9339 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4803ec80b676f15acd2d32fe350e054f = $(`<div id="html_4803ec80b676f15acd2d32fe350e054f" style="width: 100.0%; height: 100.0%;">Blue Lakes Baptist Church</div>`)[0];
+            popup_1e45712f784cb0ed6744a1fc47cd9339.setContent(html_4803ec80b676f15acd2d32fe350e054f);
+        
+
+        marker_6cbf9f610f4f1af32c7d079b03d885e2.bindPopup(popup_1e45712f784cb0ed6744a1fc47cd9339)
+        ;
+
+        
+    
+    
+            var marker_5ced50cff89c70999a54e3242f3dd553 = L.marker(
+                [35.22524670073062, -97.43554144792115],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_02c14ae480f21156f0db5cfc0e42c39a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_5ced50cff89c70999a54e3242f3dd553.setIcon(icon_02c14ae480f21156f0db5cfc0e42c39a);
+        
+    
+        var popup_7c2d33fbdb5d2d146268608f09de8241 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1fa5bd80b570779edaeb86c51d41e6d6 = $(`<div id="html_1fa5bd80b570779edaeb86c51d41e6d6" style="width: 100.0%; height: 100.0%;">St. Joseph's Catholic Church</div>`)[0];
+            popup_7c2d33fbdb5d2d146268608f09de8241.setContent(html_1fa5bd80b570779edaeb86c51d41e6d6);
+        
+
+        marker_5ced50cff89c70999a54e3242f3dd553.bindPopup(popup_7c2d33fbdb5d2d146268608f09de8241)
+        ;
+
+        
+    
+    
+            var marker_bd195530ca5c59ffaf85c55c68d9f85b = L.marker(
+                [35.219123549841434, -97.42771224857736],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_9d0c951af32942739ca6980e06c6d89e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_bd195530ca5c59ffaf85c55c68d9f85b.setIcon(icon_9d0c951af32942739ca6980e06c6d89e);
+        
+    
+        var popup_ff5299d0b55f94294c2d88f107db868b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_04633af65e0ac1770daf1e91ea8baeb4 = $(`<div id="html_04633af65e0ac1770daf1e91ea8baeb4" style="width: 100.0%; height: 100.0%;">Alameda Church of Christ</div>`)[0];
+            popup_ff5299d0b55f94294c2d88f107db868b.setContent(html_04633af65e0ac1770daf1e91ea8baeb4);
+        
+
+        marker_bd195530ca5c59ffaf85c55c68d9f85b.bindPopup(popup_ff5299d0b55f94294c2d88f107db868b)
+        ;
+
+        
+    
+    
+            var marker_141bae2f91d06f809fe8c5fdd1eeecea = L.marker(
+                [35.21947062335474, -97.41621121623865],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_ae90792f2cad7fc86cec998e4b5f6807 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_141bae2f91d06f809fe8c5fdd1eeecea.setIcon(icon_ae90792f2cad7fc86cec998e4b5f6807);
+        
+    
+        var popup_4da5f31606db53f0235c12006a81c449 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_eb8dda1dd9eb747ad8650c9fd382e053 = $(`<div id="html_eb8dda1dd9eb747ad8650c9fd382e053" style="width: 100.0%; height: 100.0%;">Alameda Baptist Church</div>`)[0];
+            popup_4da5f31606db53f0235c12006a81c449.setContent(html_eb8dda1dd9eb747ad8650c9fd382e053);
+        
+
+        marker_141bae2f91d06f809fe8c5fdd1eeecea.bindPopup(popup_4da5f31606db53f0235c12006a81c449)
+        ;
+
+        
+    
+    
+            var marker_a6ec790d77bc9e9d35ed7173e184a88c = L.marker(
+                [35.21681795227586, -97.37478929540512],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_ebb9cdb3b12aa12ba3ab77f8c5f8595a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_a6ec790d77bc9e9d35ed7173e184a88c.setIcon(icon_ebb9cdb3b12aa12ba3ab77f8c5f8595a);
+        
+    
+        var popup_5a28fd85d6d05db75b854d0f07d16935 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ab407c7a669b7568beb34ae786971e3e = $(`<div id="html_ab407c7a669b7568beb34ae786971e3e" style="width: 100.0%; height: 100.0%;">Lakeside Church of God</div>`)[0];
+            popup_5a28fd85d6d05db75b854d0f07d16935.setContent(html_ab407c7a669b7568beb34ae786971e3e);
+        
+
+        marker_a6ec790d77bc9e9d35ed7173e184a88c.bindPopup(popup_5a28fd85d6d05db75b854d0f07d16935)
+        ;
+
+        
+    
+    
+            var marker_1accd292e6bfa6487e4028153323cbe3 = L.marker(
+                [35.23274830086724, -97.39134669038965],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_49d239c6bee284055419efcb59cde01f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_1accd292e6bfa6487e4028153323cbe3.setIcon(icon_49d239c6bee284055419efcb59cde01f);
+        
+    
+        var popup_dea6541c390494b02f529d271451851a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_cb9c87cc8dda836443cb61ffd3042f86 = $(`<div id="html_cb9c87cc8dda836443cb61ffd3042f86" style="width: 100.0%; height: 100.0%;">Norman Korean Baptist Church</div>`)[0];
+            popup_dea6541c390494b02f529d271451851a.setContent(html_cb9c87cc8dda836443cb61ffd3042f86);
+        
+
+        marker_1accd292e6bfa6487e4028153323cbe3.bindPopup(popup_dea6541c390494b02f529d271451851a)
+        ;
+
+        
+    
+    
+            var marker_e6430f0294b4001d3940a731b712cdaa = L.marker(
+                [35.22947745100519, -97.44112385487509],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_fef6db31e5293ab5a38708e807d6147a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_e6430f0294b4001d3940a731b712cdaa.setIcon(icon_fef6db31e5293ab5a38708e807d6147a);
+        
+    
+        var popup_92756781d458347addfce1d066ce982a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4838de895a3be78a1ef744866ebe60f2 = $(`<div id="html_4838de895a3be78a1ef744866ebe60f2" style="width: 100.0%; height: 100.0%;">Trinity Baptist Church</div>`)[0];
+            popup_92756781d458347addfce1d066ce982a.setContent(html_4838de895a3be78a1ef744866ebe60f2);
+        
+
+        marker_e6430f0294b4001d3940a731b712cdaa.bindPopup(popup_92756781d458347addfce1d066ce982a)
+        ;
+
+        
+    
+    
+            var marker_acc4afb82604be70ddeadef5fde475c5 = L.marker(
+                [35.235345468013286, -97.41295286493904],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_8d90c501a4bdba9cba74738022485d6a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_acc4afb82604be70ddeadef5fde475c5.setIcon(icon_8d90c501a4bdba9cba74738022485d6a);
+        
+    
+        var popup_3c6d0de426f4ee1e19530b5288f44aa8 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3811a2d7f89e39a4516bd8fc05cc51d5 = $(`<div id="html_3811a2d7f89e39a4516bd8fc05cc51d5" style="width: 100.0%; height: 100.0%;">Immanuel Baptist Church</div>`)[0];
+            popup_3c6d0de426f4ee1e19530b5288f44aa8.setContent(html_3811a2d7f89e39a4516bd8fc05cc51d5);
+        
+
+        marker_acc4afb82604be70ddeadef5fde475c5.bindPopup(popup_3c6d0de426f4ee1e19530b5288f44aa8)
+        ;
+
+        
+    
+    
+            var marker_99eed424d05182becbeb204563050b5b = L.marker(
+                [35.24872525676142, -97.42867171488469],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_d3f228f9c180209c198503e6a8e78766 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_99eed424d05182becbeb204563050b5b.setIcon(icon_d3f228f9c180209c198503e6a8e78766);
+        
+    
+        var popup_e06f6d5a455ba0833452a90e55256f75 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d1921e52c7586f4ed6d3fbbd5efaeac7 = $(`<div id="html_d1921e52c7586f4ed6d3fbbd5efaeac7" style="width: 100.0%; height: 100.0%;">Northeast Baptist Church</div>`)[0];
+            popup_e06f6d5a455ba0833452a90e55256f75.setContent(html_d1921e52c7586f4ed6d3fbbd5efaeac7);
+        
+
+        marker_99eed424d05182becbeb204563050b5b.bindPopup(popup_e06f6d5a455ba0833452a90e55256f75)
+        ;
+
+        
+    
+    
+            var marker_7170f2a1b6f9bbbc63660d95be895046 = L.marker(
+                [35.25893575955331, -97.42285369899572],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_5bd11a05dc9f049d9e3fb9a32117073a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_7170f2a1b6f9bbbc63660d95be895046.setIcon(icon_5bd11a05dc9f049d9e3fb9a32117073a);
+        
+    
+        var popup_7289b36d4bf0cc9a4b3c1598fcdf2dd1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_93a3c36d7eb8d3f548ea033d6b6d8d75 = $(`<div id="html_93a3c36d7eb8d3f548ea033d6b6d8d75" style="width: 100.0%; height: 100.0%;">Holy Ascension Orthodox Christian Church</div>`)[0];
+            popup_7289b36d4bf0cc9a4b3c1598fcdf2dd1.setContent(html_93a3c36d7eb8d3f548ea033d6b6d8d75);
+        
+
+        marker_7170f2a1b6f9bbbc63660d95be895046.bindPopup(popup_7289b36d4bf0cc9a4b3c1598fcdf2dd1)
+        ;
+
+        
+    
+    
+            var marker_899b47255bf91b9d41f19502115b7880 = L.marker(
+                [35.25822731730344, -97.43790909290931],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_d6aa965308954e09e32d9da7a4c427da = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_899b47255bf91b9d41f19502115b7880.setIcon(icon_d6aa965308954e09e32d9da7a4c427da);
+        
+    
+        var popup_d759be96e4b901edf62f3b464cf2d3dd = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ddacc3664152cf5c743c5fffd0e32cb7 = $(`<div id="html_ddacc3664152cf5c743c5fffd0e32cb7" style="width: 100.0%; height: 100.0%;">Apostolic Worship Center</div>`)[0];
+            popup_d759be96e4b901edf62f3b464cf2d3dd.setContent(html_ddacc3664152cf5c743c5fffd0e32cb7);
+        
+
+        marker_899b47255bf91b9d41f19502115b7880.bindPopup(popup_d759be96e4b901edf62f3b464cf2d3dd)
+        ;
+
+        
+    
+    
+            var marker_62bdcf5a5b66b5cfcd891f73cd908578 = L.marker(
+                [35.235845686841856, -97.44811613832856],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_4f082f388a9c2bbca9e3471ee581a068 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_62bdcf5a5b66b5cfcd891f73cd908578.setIcon(icon_4f082f388a9c2bbca9e3471ee581a068);
+        
+    
+        var popup_ff390f4a5dc2a0bdfed91228ce30c63d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c354f951f084193eda05d9238fe8390c = $(`<div id="html_c354f951f084193eda05d9238fe8390c" style="width: 100.0%; height: 100.0%;">Concord Missionary Baptist Church</div>`)[0];
+            popup_ff390f4a5dc2a0bdfed91228ce30c63d.setContent(html_c354f951f084193eda05d9238fe8390c);
+        
+
+        marker_62bdcf5a5b66b5cfcd891f73cd908578.bindPopup(popup_ff390f4a5dc2a0bdfed91228ce30c63d)
+        ;
+
+        
+    
+    
+            var marker_e3dbc578ceb66783a7cc5e8d0405bb42 = L.marker(
+                [35.238805251247996, -97.44786096219308],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_1bf480152c50bad806fd3e979fc270c7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_e3dbc578ceb66783a7cc5e8d0405bb42.setIcon(icon_1bf480152c50bad806fd3e979fc270c7);
+        
+    
+        var popup_94be71b7dce5a0774e642131c5fa133b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_477238bf3c781bea922e05101e372742 = $(`<div id="html_477238bf3c781bea922e05101e372742" style="width: 100.0%; height: 100.0%;">First Hispanic Baptist Church</div>`)[0];
+            popup_94be71b7dce5a0774e642131c5fa133b.setContent(html_477238bf3c781bea922e05101e372742);
+        
+
+        marker_e3dbc578ceb66783a7cc5e8d0405bb42.bindPopup(popup_94be71b7dce5a0774e642131c5fa133b)
+        ;
+
+        
+    
+    
+            var marker_d4574d634b6e77b9447a204b0c6e666b = L.marker(
+                [35.24180638937583, -97.43699045882155],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_33daa2710c117f3652d53770e3365596 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_d4574d634b6e77b9447a204b0c6e666b.setIcon(icon_33daa2710c117f3652d53770e3365596);
+        
+    
+        var popup_e642d9ca91d39574afb84bc65088a870 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f97e8e20cfac35114da52487f4a14a28 = $(`<div id="html_f97e8e20cfac35114da52487f4a14a28" style="width: 100.0%; height: 100.0%;">Norman Community Church of the Nazarene</div>`)[0];
+            popup_e642d9ca91d39574afb84bc65088a870.setContent(html_f97e8e20cfac35114da52487f4a14a28);
+        
+
+        marker_d4574d634b6e77b9447a204b0c6e666b.bindPopup(popup_e642d9ca91d39574afb84bc65088a870)
+        ;
+
+        
+    
+    
+            var marker_3e4fec30e39c6a1b49b441bcbbe494cb = L.marker(
+                [35.258519029605814, -97.44311468607312],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_0a4ec789bd2abb10b7c7985c6a6c0f21 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_3e4fec30e39c6a1b49b441bcbbe494cb.setIcon(icon_0a4ec789bd2abb10b7c7985c6a6c0f21);
+        
+    
+        var popup_ca23e53d04e4433374ceba62d3c81a66 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8e0faaea64f247f400036e04a47448c4 = $(`<div id="html_8e0faaea64f247f400036e04a47448c4" style="width: 100.0%; height: 100.0%;">United Pentecostal Church</div>`)[0];
+            popup_ca23e53d04e4433374ceba62d3c81a66.setContent(html_8e0faaea64f247f400036e04a47448c4);
+        
+
+        marker_3e4fec30e39c6a1b49b441bcbbe494cb.bindPopup(popup_ca23e53d04e4433374ceba62d3c81a66)
+        ;
+
+        
+    
+    
+            var marker_bb30a0242a1c339d394e7f78674ddd25 = L.marker(
+                [35.23235435426552, -97.44446611054461],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_4cc3af78132ce76640e3d7d72b0edea6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_bb30a0242a1c339d394e7f78674ddd25.setIcon(icon_4cc3af78132ce76640e3d7d72b0edea6);
+        
+    
+        var popup_422bc33bb4835d843fdf1c9985693c6a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1200276d53a840274d71b15356a17f1d = $(`<div id="html_1200276d53a840274d71b15356a17f1d" style="width: 100.0%; height: 100.0%;">Northside Church of God</div>`)[0];
+            popup_422bc33bb4835d843fdf1c9985693c6a.setContent(html_1200276d53a840274d71b15356a17f1d);
+        
+
+        marker_bb30a0242a1c339d394e7f78674ddd25.bindPopup(popup_422bc33bb4835d843fdf1c9985693c6a)
+        ;
+
+        
+    
+    
+            var marker_868e59faf7072f078f4da748f5c218f6 = L.marker(
+                [35.21979624440561, -97.43493904859594],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_f3d20e99bf62cf9e21c0ed441a6aa596 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_868e59faf7072f078f4da748f5c218f6.setIcon(icon_f3d20e99bf62cf9e21c0ed441a6aa596);
+        
+    
+        var popup_fec7a5fccbea9e37be66ee671b3b4552 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8cec7ab2a09f99ed9356a6fbdf2fd8af = $(`<div id="html_8cec7ab2a09f99ed9356a6fbdf2fd8af" style="width: 100.0%; height: 100.0%;">Trinity Holiness Church</div>`)[0];
+            popup_fec7a5fccbea9e37be66ee671b3b4552.setContent(html_8cec7ab2a09f99ed9356a6fbdf2fd8af);
+        
+
+        marker_868e59faf7072f078f4da748f5c218f6.bindPopup(popup_fec7a5fccbea9e37be66ee671b3b4552)
+        ;
+
+        
+    
+    
+            var marker_f754eaf4ac31691ad24f473985ddeddd = L.marker(
+                [35.22135874419089, -97.42912898441531],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_f7cea1293bd32b5aba85ca6341787d7e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_f754eaf4ac31691ad24f473985ddeddd.setIcon(icon_f7cea1293bd32b5aba85ca6341787d7e);
+        
+    
+        var popup_5daf7947e95aa0e65b21c6936b99813b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1db96d93c615853c8098d0149c7c52db = $(`<div id="html_1db96d93c615853c8098d0149c7c52db" style="width: 100.0%; height: 100.0%;">Community Missionary Baptist Church</div>`)[0];
+            popup_5daf7947e95aa0e65b21c6936b99813b.setContent(html_1db96d93c615853c8098d0149c7c52db);
+        
+
+        marker_f754eaf4ac31691ad24f473985ddeddd.bindPopup(popup_5daf7947e95aa0e65b21c6936b99813b)
+        ;
+
+        
+    
+    
+            var marker_ec53d2ca50aa4940358b228d43837ba7 = L.marker(
+                [35.22831592519715, -97.43353164174474],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_aa0effc796d66597a167952dbd270113 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_ec53d2ca50aa4940358b228d43837ba7.setIcon(icon_aa0effc796d66597a167952dbd270113);
+        
+    
+        var popup_c291f7347f6a6d2d04a8ccaa57786cba = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6b4900430b2452c8f7d76b6d1695b234 = $(`<div id="html_6b4900430b2452c8f7d76b6d1695b234" style="width: 100.0%; height: 100.0%;">Southern Oklahoma Chinese Baptist Church</div>`)[0];
+            popup_c291f7347f6a6d2d04a8ccaa57786cba.setContent(html_6b4900430b2452c8f7d76b6d1695b234);
+        
+
+        marker_ec53d2ca50aa4940358b228d43837ba7.bindPopup(popup_c291f7347f6a6d2d04a8ccaa57786cba)
+        ;
+
+        
+    
+    
+            var marker_6351148da896ed9ab7b23e34ea087e7f = L.marker(
+                [35.2175171491785, -97.41775687153076],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_6a17d6a913868e40c444590be93c81d2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_6351148da896ed9ab7b23e34ea087e7f.setIcon(icon_6a17d6a913868e40c444590be93c81d2);
+        
+    
+        var popup_d1a8a4f671f1456c2cfeaf6faea07d26 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c0a2bc1ed9e73cee6ef94b98ac57f360 = $(`<div id="html_c0a2bc1ed9e73cee6ef94b98ac57f360" style="width: 100.0%; height: 100.0%;">Grace Church</div>`)[0];
+            popup_d1a8a4f671f1456c2cfeaf6faea07d26.setContent(html_c0a2bc1ed9e73cee6ef94b98ac57f360);
+        
+
+        marker_6351148da896ed9ab7b23e34ea087e7f.bindPopup(popup_d1a8a4f671f1456c2cfeaf6faea07d26)
+        ;
+
+        
+    
+    
+            var marker_3498907a589afed4feb27189465962d8 = L.marker(
+                [35.21821835593269, -97.41136248594273],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_fc98dc8373dd233615c752dd51d80930 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_3498907a589afed4feb27189465962d8.setIcon(icon_fc98dc8373dd233615c752dd51d80930);
+        
+    
+        var popup_3183a9e338f35d234071a06670a6e122 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e2a7e05d610cc9a81ae5d2f539bba4e7 = $(`<div id="html_e2a7e05d610cc9a81ae5d2f539bba4e7" style="width: 100.0%; height: 100.0%;">Norman Seventh-Day Adventist Church</div>`)[0];
+            popup_3183a9e338f35d234071a06670a6e122.setContent(html_e2a7e05d610cc9a81ae5d2f539bba4e7);
+        
+
+        marker_3498907a589afed4feb27189465962d8.bindPopup(popup_3183a9e338f35d234071a06670a6e122)
+        ;
+
+        
+    
+    
+            var marker_a04ca8854dd92f1db029f2f43a636afc = L.marker(
+                [35.23238143522819, -97.37591441263591],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_8ce7e047c4ccf78c106e5cd8c68d5e51 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_a04ca8854dd92f1db029f2f43a636afc.setIcon(icon_8ce7e047c4ccf78c106e5cd8c68d5e51);
+        
+    
+        var popup_92484258fa5064e98f8645463982121a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9d4058039a9522cf9cf3bba84e693f99 = $(`<div id="html_9d4058039a9522cf9cf3bba84e693f99" style="width: 100.0%; height: 100.0%;">New Hope Baptist Church</div>`)[0];
+            popup_92484258fa5064e98f8645463982121a.setContent(html_9d4058039a9522cf9cf3bba84e693f99);
+        
+
+        marker_a04ca8854dd92f1db029f2f43a636afc.bindPopup(popup_92484258fa5064e98f8645463982121a)
+        ;
+
+        
+    
+    
+            var marker_2cc33de38ac0ced74529f9babf6937ad = L.marker(
+                [35.265004987498955, -97.4467527400931],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_cd6cf0e9acb17ea3f3e98291bb0e747f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_2cc33de38ac0ced74529f9babf6937ad.setIcon(icon_cd6cf0e9acb17ea3f3e98291bb0e747f);
+        
+    
+        var popup_a91d2c0e18f38583abef5cb939748b1e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2eef53f653da7d715d82e98ae68de997 = $(`<div id="html_2eef53f653da7d715d82e98ae68de997" style="width: 100.0%; height: 100.0%;">Northgate Baptist Church</div>`)[0];
+            popup_a91d2c0e18f38583abef5cb939748b1e.setContent(html_2eef53f653da7d715d82e98ae68de997);
+        
+
+        marker_2cc33de38ac0ced74529f9babf6937ad.bindPopup(popup_a91d2c0e18f38583abef5cb939748b1e)
+        ;
+
+        
+    
+    
+            var marker_48afa4c4315de8041e06e9ae27e8fa6a = L.marker(
+                [35.1913818925535, -97.47983854618873],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_327fe75f2c142cfeb9abc3a7db5a19a6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_48afa4c4315de8041e06e9ae27e8fa6a.setIcon(icon_327fe75f2c142cfeb9abc3a7db5a19a6);
+        
+    
+        var popup_e0418dce5cb68f204f33cc3c60df3f7c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6d2f2eb5c2873c9de04edf3d0f474b84 = $(`<div id="html_6d2f2eb5c2873c9de04edf3d0f474b84" style="width: 100.0%; height: 100.0%;">GO Church</div>`)[0];
+            popup_e0418dce5cb68f204f33cc3c60df3f7c.setContent(html_6d2f2eb5c2873c9de04edf3d0f474b84);
+        
+
+        marker_48afa4c4315de8041e06e9ae27e8fa6a.bindPopup(popup_e0418dce5cb68f204f33cc3c60df3f7c)
+        ;
+
+        
+    
+    
+            var marker_01785fc46176609583267a32008ba0f5 = L.marker(
+                [35.19226663961843, -97.47420891878389],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_872f41353be16234de7a41a74dfc4238 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_01785fc46176609583267a32008ba0f5.setIcon(icon_872f41353be16234de7a41a74dfc4238);
+        
+    
+        var popup_bf60e923c51bfee71e010065077d9491 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c83d2c4a5bc56bcd6318006673b37e99 = $(`<div id="html_c83d2c4a5bc56bcd6318006673b37e99" style="width: 100.0%; height: 100.0%;">South Canadian Valley Church of Christ</div>`)[0];
+            popup_bf60e923c51bfee71e010065077d9491.setContent(html_c83d2c4a5bc56bcd6318006673b37e99);
+        
+
+        marker_01785fc46176609583267a32008ba0f5.bindPopup(popup_bf60e923c51bfee71e010065077d9491)
+        ;
+
+        
+    
+    
+            var marker_64e4d5c98b25aec59baffff15a30ee1b = L.marker(
+                [35.19017272265026, -97.46381576049805],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_caba6b01e84dd96f1182e4246163ff2e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_64e4d5c98b25aec59baffff15a30ee1b.setIcon(icon_caba6b01e84dd96f1182e4246163ff2e);
+        
+    
+        var popup_589b32a302a1372bb7f6b5630beae402 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_59e4cb2f1bebbca9557bdd1cc73b3933 = $(`<div id="html_59e4cb2f1bebbca9557bdd1cc73b3933" style="width: 100.0%; height: 100.0%;">St. Michael's Episcopal Church</div>`)[0];
+            popup_589b32a302a1372bb7f6b5630beae402.setContent(html_59e4cb2f1bebbca9557bdd1cc73b3933);
+        
+
+        marker_64e4d5c98b25aec59baffff15a30ee1b.bindPopup(popup_589b32a302a1372bb7f6b5630beae402)
+        ;
+
+        
+    
+    
+            var marker_513cb5be131c077dcfdf99f77ac008fc = L.marker(
+                [35.1976928773938, -97.4237587915389],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_59005c1923a5ad2849537632890202d0 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_513cb5be131c077dcfdf99f77ac008fc.setIcon(icon_59005c1923a5ad2849537632890202d0);
+        
+    
+        var popup_7cadbd1c91849a50913f78f0c3e8db5e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b3c06ad45d1a0a721fab74d629d81c35 = $(`<div id="html_b3c06ad45d1a0a721fab74d629d81c35" style="width: 100.0%; height: 100.0%;">Christ the King Presbyterian Church</div>`)[0];
+            popup_7cadbd1c91849a50913f78f0c3e8db5e.setContent(html_b3c06ad45d1a0a721fab74d629d81c35);
+        
+
+        marker_513cb5be131c077dcfdf99f77ac008fc.bindPopup(popup_7cadbd1c91849a50913f78f0c3e8db5e)
+        ;
+
+        
+    
+    
+            var marker_e46db8445d58232a6b7b09f505a210d7 = L.marker(
+                [35.19014323037328, -97.40705034323372],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_1d98a035fd5678e935872c2fd99fd513 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_e46db8445d58232a6b7b09f505a210d7.setIcon(icon_1d98a035fd5678e935872c2fd99fd513);
+        
+    
+        var popup_286df1b38f55f75e8509b105ea010cf0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0e5501e776dbdb79bd98583e6523fcbe = $(`<div id="html_0e5501e776dbdb79bd98583e6523fcbe" style="width: 100.0%; height: 100.0%;">Kingdom Hall of Jehovah's Witnesses</div>`)[0];
+            popup_286df1b38f55f75e8509b105ea010cf0.setContent(html_0e5501e776dbdb79bd98583e6523fcbe);
+        
+
+        marker_e46db8445d58232a6b7b09f505a210d7.bindPopup(popup_286df1b38f55f75e8509b105ea010cf0)
+        ;
+
+        
+    
+    
+            var marker_65f1e77186b8f98f3696c9d41b645527 = L.marker(
+                [35.20329567758692, -97.40196202479454],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_5baf1985ec56a1106ea77e4f11f7917e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_65f1e77186b8f98f3696c9d41b645527.setIcon(icon_5baf1985ec56a1106ea77e4f11f7917e);
+        
+    
+        var popup_359ed419907662947019f2c0266989f8 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8c3277902e44b63ec352d921544ec061 = $(`<div id="html_8c3277902e44b63ec352d921544ec061" style="width: 100.0%; height: 100.0%;">Norman First Assembly of God</div>`)[0];
+            popup_359ed419907662947019f2c0266989f8.setContent(html_8c3277902e44b63ec352d921544ec061);
+        
+
+        marker_65f1e77186b8f98f3696c9d41b645527.bindPopup(popup_359ed419907662947019f2c0266989f8)
+        ;
+
+        
+    
+    
+            var marker_2a229af53dd9e88b7845e09e880e2216 = L.marker(
+                [35.18825783462422, -97.31498722625231],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_f7f4ea6d7c021fe4c3d7637e9aaf2c17 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_2a229af53dd9e88b7845e09e880e2216.setIcon(icon_f7f4ea6d7c021fe4c3d7637e9aaf2c17);
+        
+    
+        var popup_5d247451d10ff7e796384a574c18b0a5 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_85603778dc29debe1589328ef860d396 = $(`<div id="html_85603778dc29debe1589328ef860d396" style="width: 100.0%; height: 100.0%;">Hope Community Church</div>`)[0];
+            popup_5d247451d10ff7e796384a574c18b0a5.setContent(html_85603778dc29debe1589328ef860d396);
+        
+
+        marker_2a229af53dd9e88b7845e09e880e2216.bindPopup(popup_5d247451d10ff7e796384a574c18b0a5)
+        ;
+
+        
+    
+    
+            var marker_2ac32ca03b6d7708d29b0a576aea133e = L.marker(
+                [35.23369988707107, -97.27868084970082],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_3a9a1153969d23e7b1baacf44dad5a11 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_2ac32ca03b6d7708d29b0a576aea133e.setIcon(icon_3a9a1153969d23e7b1baacf44dad5a11);
+        
+    
+        var popup_dd7dfa737ce10699217479c56696c172 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e6f40f6b2abf6fe7058ccf424600d593 = $(`<div id="html_e6f40f6b2abf6fe7058ccf424600d593" style="width: 100.0%; height: 100.0%;">Lakeview Baptist Church</div>`)[0];
+            popup_dd7dfa737ce10699217479c56696c172.setContent(html_e6f40f6b2abf6fe7058ccf424600d593);
+        
+
+        marker_2ac32ca03b6d7708d29b0a576aea133e.bindPopup(popup_dd7dfa737ce10699217479c56696c172)
+        ;
+
+        
+    
+    
+            var marker_b48cc2b45bcc7033d8b32ec76f8daa30 = L.marker(
+                [35.278135543694624, -97.32348446493081],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_549f3cb9aaf3cf914bafde2aa1c10592 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_b48cc2b45bcc7033d8b32ec76f8daa30.setIcon(icon_549f3cb9aaf3cf914bafde2aa1c10592);
+        
+    
+        var popup_d80ecad667f6620ff4919998da7f5f03 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_73f40fc8f05bc06928daeac7610d3dfd = $(`<div id="html_73f40fc8f05bc06928daeac7610d3dfd" style="width: 100.0%; height: 100.0%;">Franklin Road Baptist Church</div>`)[0];
+            popup_d80ecad667f6620ff4919998da7f5f03.setContent(html_73f40fc8f05bc06928daeac7610d3dfd);
+        
+
+        marker_b48cc2b45bcc7033d8b32ec76f8daa30.bindPopup(popup_d80ecad667f6620ff4919998da7f5f03)
+        ;
+
+        
+    
+    
+            var marker_be4b2e545be2b0c142bb538afea32ccd = L.marker(
+                [35.244639784594746, -97.48927354357502],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_8a0bc983a07984f4970426575a58c6cf = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_be4b2e545be2b0c142bb538afea32ccd.setIcon(icon_8a0bc983a07984f4970426575a58c6cf);
+        
+    
+        var popup_bd0097f088d2ad44852750fa4f4d6f11 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3ed68b777957c2bd3ce2436a367d3670 = $(`<div id="html_3ed68b777957c2bd3ce2436a367d3670" style="width: 100.0%; height: 100.0%;">Norman Bible Church</div>`)[0];
+            popup_bd0097f088d2ad44852750fa4f4d6f11.setContent(html_3ed68b777957c2bd3ce2436a367d3670);
+        
+
+        marker_be4b2e545be2b0c142bb538afea32ccd.bindPopup(popup_bd0097f088d2ad44852750fa4f4d6f11)
+        ;
+
+        
+    
+    
+            var marker_c5c32340f2cd3c6130e57d38b49e0811 = L.marker(
+                [35.22661527135362, -97.47227279951005],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_fd06993cccdfa6373e70c376aea24656 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_c5c32340f2cd3c6130e57d38b49e0811.setIcon(icon_fd06993cccdfa6373e70c376aea24656);
+        
+    
+        var popup_cc1b5f35552525a95742f69106303eaf = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0cbef894e4e6b5819096e11cfef0691a = $(`<div id="html_0cbef894e4e6b5819096e11cfef0691a" style="width: 100.0%; height: 100.0%;">Sundown Drive</div>`)[0];
+            popup_cc1b5f35552525a95742f69106303eaf.setContent(html_0cbef894e4e6b5819096e11cfef0691a);
+        
+
+        marker_c5c32340f2cd3c6130e57d38b49e0811.bindPopup(popup_cc1b5f35552525a95742f69106303eaf)
+        ;
+
+        
+    
+    
+            var marker_41645eab04e8eb46fae3de15e768fabd = L.marker(
+                [35.22247105283456, -97.43907009648431],
+                {}
+            ).addTo(map_70a83a80846318f37a59150eb7ec55e6);
+        
+    
+            var icon_d30e355e95d9c53e50b4a567c2e52472 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "glyphicon glyphicon-map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_41645eab04e8eb46fae3de15e768fabd.setIcon(icon_d30e355e95d9c53e50b4a567c2e52472);
+        
+    
+        var popup_38517e3cfe6b731e2ed2856f800361ad = L.popup({"maxWidth": "100%"});
+
+        
+            var html_944ccc28c668a13e347886a15fbf9f45 = $(`<div id="html_944ccc28c668a13e347886a15fbf9f45" style="width: 100.0%; height: 100.0%;">Sandalwood and Sage Metaphysical Shop</div>`)[0];
+            popup_38517e3cfe6b731e2ed2856f800361ad.setContent(html_944ccc28c668a13e347886a15fbf9f45);
+        
+
+        marker_41645eab04e8eb46fae3de15e768fabd.bindPopup(popup_38517e3cfe6b731e2ed2856f800361ad)
+        ;
+
+        
+    
+</script>
+</html>
